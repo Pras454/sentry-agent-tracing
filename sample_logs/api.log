@@ -1,0 +1,400 @@
+2026-12-14T00:00:00Z WARN api retry attempt 6450 for upstream
+2026-12-14T00:01:00Z INFO api health check ok
+2026-12-14T00:02:00Z INFO api health check ok
+2026-12-14T00:03:00Z INFO api cache hit ratio 5969%
+2026-12-14T00:04:00Z INFO api cache hit ratio 6006%
+2026-12-14T00:05:00Z INFO api health check ok
+2026-12-14T00:06:00Z INFO api health check ok
+2026-12-14T00:07:00Z INFO api health check ok
+2026-12-14T00:08:00Z INFO api connection pool size 7677
+2026-12-14T00:09:00Z INFO api cache hit ratio 8923%
+2026-12-14T00:10:00Z INFO api request completed in 4133ms
+2026-12-14T00:11:00Z INFO api request completed in 19ms
+2026-12-14T00:12:00Z INFO api request completed in 4208ms
+2026-12-14T00:13:00Z INFO api connection pool size 1953
+2026-12-14T00:14:00Z INFO api job 6246 done
+2026-12-14T00:15:00Z INFO api cache hit ratio 3795%
+2026-12-14T00:16:00Z INFO api health check ok
+2026-12-14T00:17:00Z INFO api health check ok
+2026-12-14T00:18:00Z INFO api job 7721 done
+2026-12-14T00:19:00Z INFO api request completed in 897ms
+2026-12-14T00:20:00Z INFO api request completed in 3737ms
+2026-12-14T00:21:00Z INFO api request completed in 6070ms
+2026-12-14T00:22:00Z INFO api cache hit ratio 8251%
+2026-12-14T00:23:00Z WARN api retry budget nearly exhausted
+2026-12-14T00:24:00Z INFO api health check ok
+2026-12-14T00:25:00Z ERROR api unhandled exception in handler
+2026-12-14T00:26:00Z WARN api slow query 4941ms
+2026-12-14T00:27:00Z WARN api deprecated endpoint called
+2026-12-14T00:28:00Z INFO api connection pool size 2714
+2026-12-14T00:29:00Z INFO api health check ok
+2026-12-14T00:30:00Z INFO api connection pool size 402
+2026-12-14T00:31:00Z ERROR api timeout after 720ms calling upstream
+2026-12-14T00:32:00Z WARN api slow query 1696ms
+2026-12-14T00:33:00Z INFO api cache hit ratio 1614%
+2026-12-14T00:34:00Z INFO api connection pool size 4387
+2026-12-14T00:35:00Z ERROR api timeout waiting for lock
+2026-12-14T00:36:00Z WARN api retry attempt 2603 for upstream
+2026-12-14T00:37:00Z INFO api job 2763 done
+2026-12-14T00:38:00Z INFO api job 3685 done
+2026-12-14T00:39:00Z INFO api connection pool size 266
+2026-12-14T00:40:00Z INFO api cache hit ratio 2361%
+2026-12-14T00:41:00Z WARN api deprecated endpoint called
+2026-12-14T00:42:00Z INFO api job 8496 done
+2026-12-14T00:43:00Z INFO api request completed in 521ms
+2026-12-14T00:44:00Z ERROR api unhandled exception in handler
+2026-12-14T00:45:00Z WARN api deprecated endpoint called
+2026-12-14T00:46:00Z ERROR api unhandled exception in handler
+2026-12-14T00:47:00Z INFO api cache hit ratio 396%
+2026-12-14T00:48:00Z INFO api job 3510 done
+2026-12-14T00:49:00Z INFO api cache hit ratio 5548%
+2026-12-14T00:50:00Z INFO api cache hit ratio 2288%
+2026-12-14T00:51:00Z INFO api health check ok
+2026-12-14T00:52:00Z INFO api connection pool size 2503
+2026-12-14T00:53:00Z WARN api deprecated endpoint called
+2026-12-14T00:54:00Z INFO api connection pool size 3868
+2026-12-14T00:55:00Z INFO api job 5127 done
+2026-12-14T00:56:00Z INFO api job 7954 done
+2026-12-14T00:57:00Z INFO api cache hit ratio 2970%
+2026-12-14T00:58:00Z INFO api health check ok
+2026-12-14T00:59:00Z INFO api job 2120 done
+2026-12-14T01:00:00Z INFO api health check ok
+2026-12-14T01:01:00Z INFO api job 4266 done
+2026-12-14T01:02:00Z INFO api job 8877 done
+2026-12-14T01:03:00Z WARN api retry attempt 2848 for upstream
+2026-12-14T01:04:00Z INFO api health check ok
+2026-12-14T01:05:00Z INFO api connection pool size 2509
+2026-12-14T01:06:00Z INFO api cache hit ratio 2056%
+2026-12-14T01:07:00Z WARN api deprecated endpoint called
+2026-12-14T01:08:00Z WARN api retry attempt 1447 for upstream
+2026-12-14T01:09:00Z INFO api connection pool size 8848
+2026-12-14T01:10:00Z INFO api job 6300 done
+2026-12-14T01:11:00Z WARN api deprecated endpoint called
+2026-12-14T01:12:00Z INFO api health check ok
+2026-12-14T01:13:00Z INFO api cache hit ratio 4024%
+2026-12-14T01:14:00Z WARN api retry attempt 542 for upstream
+2026-12-14T01:15:00Z INFO api job 2121 done
+2026-12-14T01:16:00Z INFO api cache hit ratio 7533%
+2026-12-14T01:17:00Z ERROR api connection refused by db
+2026-12-14T01:18:00Z INFO api job 3959 done
+2026-12-14T01:19:00Z INFO api health check ok
+2026-12-14T01:20:00Z INFO api cache hit ratio 2062%
+2026-12-14T01:21:00Z INFO api request completed in 3404ms
+2026-12-14T01:22:00Z INFO api health check ok
+2026-12-14T01:23:00Z ERROR api timeout waiting for lock
+2026-12-14T01:24:00Z INFO api job 2010 done
+2026-12-14T01:25:00Z INFO api health check ok
+2026-12-14T01:26:00Z INFO api health check ok
+2026-12-14T01:27:00Z WARN api retry attempt 6638 for upstream
+2026-12-14T01:28:00Z INFO api cache hit ratio 4186%
+2026-12-14T01:29:00Z INFO api health check ok
+2026-12-14T01:30:00Z INFO api request completed in 5772ms
+2026-12-14T01:31:00Z INFO api cache hit ratio 6280%
+2026-12-14T01:32:00Z INFO api cache hit ratio 8458%
+2026-12-14T01:33:00Z INFO api cache hit ratio 1942%
+2026-12-14T01:34:00Z INFO api job 6038 done
+2026-12-14T01:35:00Z INFO api request completed in 6102ms
+2026-12-14T01:36:00Z INFO api request completed in 7135ms
+2026-12-14T01:37:00Z ERROR api unhandled exception in handler
+2026-12-14T01:38:00Z WARN api retry budget nearly exhausted
+2026-12-14T01:39:00Z INFO api request completed in 2129ms
+2026-12-14T01:40:00Z INFO api cache hit ratio 552%
+2026-12-14T01:41:00Z INFO api health check ok
+2026-12-14T01:42:00Z INFO api connection pool size 4096
+2026-12-14T01:43:00Z INFO api job 2766 done
+2026-12-14T01:44:00Z INFO api request completed in 5544ms
+2026-12-14T01:45:00Z INFO api cache hit ratio 4774%
+2026-12-14T01:46:00Z WARN api retry budget nearly exhausted
+2026-12-14T01:47:00Z INFO api connection pool size 3633
+2026-12-14T01:48:00Z INFO api job 4393 done
+2026-12-14T01:49:00Z WARN api slow query 6167ms
+2026-12-14T01:50:00Z ERROR api timeout waiting for lock
+2026-12-14T01:51:00Z INFO api connection pool size 5311
+2026-12-14T01:52:00Z INFO api connection pool size 3191
+2026-12-14T01:53:00Z WARN api retry budget nearly exhausted
+2026-12-14T01:54:00Z WARN api retry budget nearly exhausted
+2026-12-14T01:55:00Z INFO api connection pool size 1764
+2026-12-14T01:56:00Z ERROR api timeout after 5527ms calling upstream
+2026-12-14T01:57:00Z WARN api retry budget nearly exhausted
+2026-12-14T01:58:00Z WARN api slow query 7930ms
+2026-12-14T01:59:00Z INFO api job 3161 done
+2026-12-14T02:00:00Z ERROR api timeout waiting for lock
+2026-12-14T02:01:00Z WARN api slow query 4887ms
+2026-12-14T02:02:00Z WARN api slow query 1567ms
+2026-12-14T02:03:00Z INFO api cache hit ratio 2496%
+2026-12-14T02:04:00Z INFO api request completed in 6571ms
+2026-12-14T02:05:00Z INFO api request completed in 639ms
+2026-12-14T02:06:00Z INFO api health check ok
+2026-12-14T02:07:00Z INFO api cache hit ratio 3551%
+2026-12-14T02:08:00Z INFO api health check ok
+2026-12-14T02:09:00Z INFO api request completed in 7644ms
+2026-12-14T02:10:00Z INFO api connection pool size 5690
+2026-12-14T02:11:00Z INFO api cache hit ratio 5444%
+2026-12-14T02:12:00Z INFO api job 671 done
+2026-12-14T02:13:00Z INFO api connection pool size 77
+2026-12-14T02:14:00Z INFO api health check ok
+2026-12-14T02:15:00Z INFO api cache hit ratio 7401%
+2026-12-14T02:16:00Z INFO api cache hit ratio 830%
+2026-12-14T02:17:00Z INFO api cache hit ratio 1534%
+2026-12-14T02:18:00Z ERROR api unhandled exception in handler
+2026-12-14T02:19:00Z INFO api health check ok
+2026-12-14T02:20:00Z INFO api health check ok
+2026-12-14T02:21:00Z INFO api cache hit ratio 2771%
+2026-12-14T02:22:00Z INFO api request completed in 3710ms
+2026-12-14T02:23:00Z INFO api connection pool size 4646
+2026-12-14T02:24:00Z INFO api job 2158 done
+2026-12-14T02:25:00Z INFO api job 1151 done
+2026-12-14T02:26:00Z INFO api request completed in 8030ms
+2026-12-14T02:27:00Z INFO api job 7235 done
+2026-12-14T02:28:00Z INFO api job 7155 done
+2026-12-14T02:29:00Z INFO api health check ok
+2026-12-14T02:30:00Z INFO api request completed in 1339ms
+2026-12-14T02:31:00Z INFO api job 5966 done
+2026-12-14T02:32:00Z INFO api health check ok
+2026-12-14T02:33:00Z WARN api retry budget nearly exhausted
+2026-12-14T02:34:00Z INFO api health check ok
+2026-12-14T02:35:00Z ERROR api timeout waiting for lock
+2026-12-14T02:36:00Z WARN api retry attempt 4466 for upstream
+2026-12-14T02:37:00Z INFO api job 7327 done
+2026-12-14T02:38:00Z INFO api connection pool size 4600
+2026-12-14T02:39:00Z INFO api request completed in 6959ms
+2026-12-14T02:40:00Z INFO api job 4000 done
+2026-12-14T02:41:00Z ERROR api connection refused by db
+2026-12-14T02:42:00Z ERROR api timeout after 3797ms calling upstream
+2026-12-14T02:43:00Z INFO api health check ok
+2026-12-14T02:44:00Z INFO api request completed in 7506ms
+2026-12-14T02:45:00Z INFO api connection pool size 5534
+2026-12-14T02:46:00Z INFO api request completed in 6808ms
+2026-12-14T02:47:00Z WARN api deprecated endpoint called
+2026-12-14T02:48:00Z INFO api cache hit ratio 5218%
+2026-12-14T02:49:00Z INFO api request completed in 3652ms
+2026-12-14T02:50:00Z INFO api cache hit ratio 7419%
+2026-12-14T02:51:00Z INFO api connection pool size 6526
+2026-12-14T02:52:00Z WARN api deprecated endpoint called
+2026-12-14T02:53:00Z INFO api job 971 done
+2026-12-14T02:54:00Z INFO api connection pool size 5316
+2026-12-14T02:55:00Z WARN api retry attempt 216 for upstream
+2026-12-14T02:56:00Z INFO api connection pool size 8682
+2026-12-14T02:57:00Z INFO api cache hit ratio 4208%
+2026-12-14T02:58:00Z INFO api health check ok
+2026-12-14T02:59:00Z INFO api request completed in 7733ms
+2026-12-14T03:00:00Z INFO api request completed in 3729ms
+2026-12-14T03:01:00Z WARN api slow query 3601ms
+2026-12-14T03:02:00Z INFO api health check ok
+2026-12-14T03:03:00Z INFO api job 8401 done
+2026-12-14T03:04:00Z WARN api retry attempt 37 for upstream
+2026-12-14T03:05:00Z INFO api connection pool size 5937
+2026-12-14T03:06:00Z INFO api job 5068 done
+2026-12-14T03:07:00Z INFO api health check ok
+2026-12-14T03:08:00Z INFO api request completed in 4175ms
+2026-12-14T03:09:00Z INFO api health check ok
+2026-12-14T03:10:00Z INFO api connection pool size 168
+2026-12-14T03:11:00Z INFO api job 3719 done
+2026-12-14T03:12:00Z WARN api slow query 4589ms
+2026-12-14T03:13:00Z INFO api request completed in 5951ms
+2026-12-14T03:14:00Z INFO api job 3258 done
+2026-12-14T03:15:00Z WARN api retry attempt 3668 for upstream
+2026-12-14T03:16:00Z ERROR api connection refused by db
+2026-12-14T03:17:00Z WARN api retry attempt 7325 for upstream
+2026-12-14T03:18:00Z INFO api health check ok
+2026-12-14T03:19:00Z INFO api request completed in 4565ms
+2026-12-14T03:20:00Z INFO api job 4600 done
+2026-12-14T03:21:00Z INFO api job 3831 done
+2026-12-14T03:22:00Z INFO api connection pool size 3558
+2026-12-14T03:23:00Z INFO api health check ok
+2026-12-14T03:24:00Z WARN api retry attempt 6987 for upstream
+2026-12-14T03:25:00Z INFO api cache hit ratio 5185%
+2026-12-14T03:26:00Z WARN api deprecated endpoint called
+2026-12-14T03:27:00Z INFO api cache hit ratio 8661%
+2026-12-14T03:28:00Z WARN api slow query 4142ms
+2026-12-14T03:29:00Z INFO api cache hit ratio 6256%
+2026-12-14T03:30:00Z INFO api connection pool size 8795
+2026-12-14T03:31:00Z INFO api health check ok
+2026-12-14T03:32:00Z WARN api retry attempt 1221 for upstream
+2026-12-14T03:33:00Z INFO api cache hit ratio 306%
+2026-12-14T03:34:00Z ERROR api connection refused by db
+2026-12-14T03:35:00Z INFO api health check ok
+2026-12-14T03:36:00Z INFO api health check ok
+2026-12-14T03:37:00Z INFO api health check ok
+2026-12-14T03:38:00Z WARN api slow query 7327ms
+2026-12-14T03:39:00Z WARN api retry budget nearly exhausted
+2026-12-14T03:40:00Z INFO api request completed in 7962ms
+2026-12-14T03:41:00Z INFO api cache hit ratio 8192%
+2026-12-14T03:42:00Z WARN api retry attempt 8690 for upstream
+2026-12-14T03:43:00Z WARN api retry budget nearly exhausted
+2026-12-14T03:44:00Z INFO api job 7934 done
+2026-12-14T03:45:00Z INFO api connection pool size 3818
+2026-12-14T03:46:00Z INFO api request completed in 247ms
+2026-12-14T03:47:00Z ERROR api connection refused by db
+2026-12-14T03:48:00Z WARN api retry budget nearly exhausted
+2026-12-14T03:49:00Z INFO api request completed in 4891ms
+2026-12-14T03:50:00Z INFO api health check ok
+2026-12-14T03:51:00Z INFO api health check ok
+2026-12-14T03:52:00Z INFO api connection pool size 2641
+2026-12-14T03:53:00Z INFO api request completed in 5799ms
+2026-12-14T03:54:00Z ERROR api unhandled exception in handler
+2026-12-14T03:55:00Z INFO api connection pool size 7939
+2026-12-14T03:56:00Z INFO api health check ok
+2026-12-14T03:57:00Z INFO api job 7662 done
+2026-12-14T03:58:00Z ERROR api unhandled exception in handler
+2026-12-14T03:59:00Z INFO api health check ok
+2026-12-14T04:00:00Z INFO api connection pool size 8848
+2026-12-14T04:01:00Z INFO api job 304 done
+2026-12-14T04:02:00Z INFO api request completed in 7753ms
+2026-12-14T04:03:00Z WARN api retry attempt 4359 for upstream
+2026-12-14T04:04:00Z INFO api health check ok
+2026-12-14T04:05:00Z WARN api retry attempt 292 for upstream
+2026-12-14T04:06:00Z INFO api health check ok
+2026-12-14T04:07:00Z INFO api job 2010 done
+2026-12-14T04:08:00Z INFO api health check ok
+2026-12-14T04:09:00Z INFO api health check ok
+2026-12-14T04:10:00Z INFO api connection pool size 2085
+2026-12-14T04:11:00Z INFO api request completed in 6479ms
+2026-12-14T04:12:00Z WARN api retry attempt 6391 for upstream
+2026-12-14T04:13:00Z INFO api request completed in 3410ms
+2026-12-14T04:14:00Z ERROR api timeout waiting for lock
+2026-12-14T04:15:00Z ERROR api unhandled exception in handler
+2026-12-14T04:16:00Z INFO api cache hit ratio 631%
+2026-12-14T04:17:00Z INFO api connection pool size 6104
+2026-12-14T04:18:00Z ERROR api connection refused by db
+2026-12-14T04:19:00Z INFO api connection pool size 3259
+2026-12-14T04:20:00Z WARN api retry attempt 1437 for upstream
+2026-12-14T04:21:00Z WARN api slow query 4326ms
+2026-12-14T04:22:00Z INFO api request completed in 6137ms
+2026-12-14T04:23:00Z WARN api retry budget nearly exhausted
+2026-12-14T04:24:00Z INFO api job 5469 done
+2026-12-14T04:25:00Z INFO api cache hit ratio 5929%
+2026-12-14T04:26:00Z ERROR api timeout waiting for lock
+2026-12-14T04:27:00Z INFO api job 5424 done
+2026-12-14T04:28:00Z WARN api retry budget nearly exhausted
+2026-12-14T04:29:00Z INFO api request completed in 3603ms
+2026-12-14T04:30:00Z INFO api request completed in 6156ms
+2026-12-14T04:31:00Z INFO api cache hit ratio 7350%
+2026-12-14T04:32:00Z INFO api health check ok
+2026-12-14T04:33:00Z INFO api connection pool size 5231
+2026-12-14T04:34:00Z INFO api cache hit ratio 4074%
+2026-12-14T04:35:00Z WARN api deprecated endpoint called
+2026-12-14T04:36:00Z INFO api request completed in 2796ms
+2026-12-14T04:37:00Z INFO api request completed in 977ms
+2026-12-14T04:38:00Z INFO api request completed in 3273ms
+2026-12-14T04:39:00Z INFO api health check ok
+2026-12-14T04:40:00Z INFO api health check ok
+2026-12-14T04:41:00Z INFO api health check ok
+2026-12-14T04:42:00Z WARN api deprecated endpoint called
+2026-12-14T04:43:00Z WARN api deprecated endpoint called
+2026-12-14T04:44:00Z INFO api request completed in 1147ms
+2026-12-14T04:45:00Z INFO api job 829 done
+2026-12-14T04:46:00Z WARN api retry budget nearly exhausted
+2026-12-14T04:47:00Z INFO api health check ok
+2026-12-14T04:48:00Z INFO api job 6781 done
+2026-12-14T04:49:00Z INFO api request completed in 3246ms
+2026-12-14T04:50:00Z INFO api request completed in 2060ms
+2026-12-14T04:51:00Z ERROR api unhandled exception in handler
+2026-12-14T04:52:00Z WARN api retry attempt 6696 for upstream
+2026-12-14T04:53:00Z INFO api request completed in 4350ms
+2026-12-14T04:54:00Z INFO api health check ok
+2026-12-14T04:55:00Z WARN api retry budget nearly exhausted
+2026-12-14T04:56:00Z INFO api cache hit ratio 3642%
+2026-12-14T04:57:00Z INFO api health check ok
+2026-12-14T04:58:00Z INFO api request completed in 4024ms
+2026-12-14T04:59:00Z INFO api request completed in 996ms
+2026-12-14T05:00:00Z WARN api retry budget nearly exhausted
+2026-12-14T05:01:00Z INFO api request completed in 4626ms
+2026-12-14T05:02:00Z INFO api request completed in 1730ms
+2026-12-14T05:03:00Z INFO api connection pool size 4136
+2026-12-14T05:04:00Z ERROR api timeout after 3983ms calling upstream
+2026-12-14T05:05:00Z ERROR api connection refused by db
+2026-12-14T05:06:00Z INFO api job 2399 done
+2026-12-14T05:07:00Z INFO api cache hit ratio 1866%
+2026-12-14T05:08:00Z INFO api job 2853 done
+2026-12-14T05:09:00Z WARN api retry budget nearly exhausted
+2026-12-14T05:10:00Z WARN api deprecated endpoint called
+2026-12-14T05:11:00Z INFO api cache hit ratio 3382%
+2026-12-14T05:12:00Z INFO api request completed in 6956ms
+2026-12-14T05:13:00Z INFO api health check ok
+2026-12-14T05:14:00Z INFO api connection pool size 6737
+2026-12-14T05:15:00Z INFO api job 6393 done
+2026-12-14T05:16:00Z WARN api retry attempt 7536 for upstream
+2026-12-14T05:17:00Z INFO api health check ok
+2026-12-14T05:18:00Z INFO api job 5802 done
+2026-12-14T05:19:00Z WARN api deprecated endpoint called
+2026-12-14T05:20:00Z WARN api deprecated endpoint called
+2026-12-14T05:21:00Z INFO api job 6474 done
+2026-12-14T05:22:00Z WARN api retry budget nearly exhausted
+2026-12-14T05:23:00Z WARN api slow query 87ms
+2026-12-14T05:24:00Z INFO api job 4217 done
+2026-12-14T05:25:00Z WARN api slow query 5177ms
+2026-12-14T05:26:00Z INFO api request completed in 896ms
+2026-12-14T05:27:00Z WARN api slow query 6638ms
+2026-12-14T05:28:00Z INFO api connection pool size 8904
+2026-12-14T05:29:00Z INFO api health check ok
+2026-12-14T05:30:00Z WARN api retry attempt 8793 for upstream
+2026-12-14T05:31:00Z INFO api cache hit ratio 5889%
+2026-12-14T05:32:00Z WARN api retry attempt 323 for upstream
+2026-12-14T05:33:00Z INFO api health check ok
+2026-12-14T05:34:00Z INFO api job 1161 done
+2026-12-14T05:35:00Z INFO api health check ok
+2026-12-14T05:36:00Z ERROR api timeout waiting for lock
+2026-12-14T05:37:00Z INFO api cache hit ratio 45%
+2026-12-14T05:38:00Z INFO api connection pool size 2507
+2026-12-14T05:39:00Z WARN api slow query 4068ms
+2026-12-14T05:40:00Z ERROR api connection refused by db
+2026-12-14T05:41:00Z INFO api connection pool size 4540
+2026-12-14T05:42:00Z INFO api job 3203 done
+2026-12-14T05:43:00Z INFO api cache hit ratio 3079%
+2026-12-14T05:44:00Z INFO api request completed in 3809ms
+2026-12-14T05:45:00Z INFO api job 8471 done
+2026-12-14T05:46:00Z INFO api request completed in 6931ms
+2026-12-14T05:47:00Z INFO api request completed in 2779ms
+2026-12-14T05:48:00Z INFO api health check ok
+2026-12-14T05:49:00Z WARN api retry budget nearly exhausted
+2026-12-14T05:50:00Z INFO api connection pool size 3642
+2026-12-14T05:51:00Z INFO api job 8375 done
+2026-12-14T05:52:00Z INFO api job 4400 done
+2026-12-14T05:53:00Z INFO api health check ok
+2026-12-14T05:54:00Z INFO api job 2489 done
+2026-12-14T05:55:00Z INFO api request completed in 6695ms
+2026-12-14T05:56:00Z WARN api retry attempt 6027 for upstream
+2026-12-14T05:57:00Z INFO api request completed in 6679ms
+2026-12-14T05:58:00Z WARN api retry attempt 492 for upstream
+2026-12-14T05:59:00Z INFO api cache hit ratio 1053%
+2026-12-14T06:00:00Z WARN api deprecated endpoint called
+2026-12-14T06:01:00Z INFO api cache hit ratio 3063%
+2026-12-14T06:02:00Z INFO api health check ok
+2026-12-14T06:03:00Z WARN api slow query 8130ms
+2026-12-14T06:04:00Z ERROR api unhandled exception in handler
+2026-12-14T06:05:00Z INFO api health check ok
+2026-12-14T06:06:00Z ERROR api timeout waiting for lock
+2026-12-14T06:07:00Z INFO api connection pool size 1645
+2026-12-14T06:08:00Z INFO api connection pool size 5369
+2026-12-14T06:09:00Z WARN api retry budget nearly exhausted
+2026-12-14T06:10:00Z INFO api job 702 done
+2026-12-14T06:11:00Z WARN api slow query 5729ms
+2026-12-14T06:12:00Z ERROR api connection refused by db
+2026-12-14T06:13:00Z INFO api health check ok
+2026-12-14T06:14:00Z INFO api connection pool size 2012
+2026-12-14T06:15:00Z INFO api cache hit ratio 1135%
+2026-12-14T06:16:00Z INFO api connection pool size 1399
+2026-12-14T06:17:00Z INFO api request completed in 1288ms
+2026-12-14T06:18:00Z INFO api health check ok
+2026-12-14T06:19:00Z WARN api slow query 4631ms
+2026-12-14T06:20:00Z INFO api cache hit ratio 288%
+2026-12-14T06:21:00Z INFO api connection pool size 8230
+2026-12-14T06:22:00Z ERROR api unhandled exception in handler
+2026-12-14T06:23:00Z INFO api connection pool size 4836
+2026-12-14T06:24:00Z INFO api cache hit ratio 6245%
+2026-12-14T06:25:00Z INFO api request completed in 2098ms
+2026-12-14T06:26:00Z ERROR api timeout waiting for lock
+2026-12-14T06:27:00Z INFO api request completed in 1516ms
+2026-12-14T06:28:00Z WARN api deprecated endpoint called
+2026-12-14T06:29:00Z WARN api retry attempt 2321 for upstream
+2026-12-14T06:30:00Z INFO api health check ok
+2026-12-14T06:31:00Z INFO api connection pool size 7486
+2026-12-14T06:32:00Z INFO api request completed in 2043ms
+2026-12-14T06:33:00Z INFO api connection pool size 1736
+2026-12-14T06:34:00Z INFO api cache hit ratio 7822%
+2026-12-14T06:35:00Z INFO api health check ok
+2026-12-14T06:36:00Z INFO api connection pool size 7437
+2026-12-14T06:37:00Z WARN api deprecated endpoint called
+2026-12-14T06:38:00Z WARN api retry attempt 7287 for upstream
+2026-12-14T06:39:00Z INFO api job 7565 done

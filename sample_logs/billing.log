@@ -1,0 +1,400 @@
+2026-12-14T00:00:00Z INFO billing health check ok
+2026-12-14T00:01:00Z INFO billing job 7931 done
+2026-12-14T00:02:00Z INFO billing connection pool size 1528
+2026-12-14T00:03:00Z INFO billing health check ok
+2026-12-14T00:04:00Z INFO billing cache hit ratio 663%
+2026-12-14T00:05:00Z INFO billing connection pool size 2125
+2026-12-14T00:06:00Z WARN billing slow query 5111ms
+2026-12-14T00:07:00Z INFO billing job 1312 done
+2026-12-14T00:08:00Z ERROR billing unhandled exception in handler
+2026-12-14T00:09:00Z INFO billing request completed in 1661ms
+2026-12-14T00:10:00Z INFO billing request completed in 1131ms
+2026-12-14T00:11:00Z INFO billing connection pool size 2538
+2026-12-14T00:12:00Z INFO billing request completed in 8120ms
+2026-12-14T00:13:00Z INFO billing connection pool size 2937
+2026-12-14T00:14:00Z WARN billing retry attempt 1378 for upstream
+2026-12-14T00:15:00Z WARN billing retry attempt 7910 for upstream
+2026-12-14T00:16:00Z INFO billing job 425 done
+2026-12-14T00:17:00Z INFO billing cache hit ratio 1809%
+2026-12-14T00:18:00Z WARN billing retry attempt 1362 for upstream
+2026-12-14T00:19:00Z WARN billing retry attempt 3884 for upstream
+2026-12-14T00:20:00Z WARN billing slow query 8178ms
+2026-12-14T00:21:00Z ERROR billing unhandled exception in handler
+2026-12-14T00:22:00Z WARN billing retry budget nearly exhausted
+2026-12-14T00:23:00Z INFO billing request completed in 7052ms
+2026-12-14T00:24:00Z INFO billing request completed in 4503ms
+2026-12-14T00:25:00Z INFO billing job 6786 done
+2026-12-14T00:26:00Z INFO billing health check ok
+2026-12-14T00:27:00Z INFO billing request completed in 1912ms
+2026-12-14T00:28:00Z INFO billing health check ok
+2026-12-14T00:29:00Z INFO billing connection pool size 1646
+2026-12-14T00:30:00Z INFO billing connection pool size 4958
+2026-12-14T00:31:00Z INFO billing cache hit ratio 6231%
+2026-12-14T00:32:00Z ERROR billing timeout waiting for lock
+2026-12-14T00:33:00Z INFO billing job 7487 done
+2026-12-14T00:34:00Z WARN billing slow query 4256ms
+2026-12-14T00:35:00Z WARN billing retry attempt 6573 for upstream
+2026-12-14T00:36:00Z INFO billing job 1383 done
+2026-12-14T00:37:00Z INFO billing job 8784 done
+2026-12-14T00:38:00Z INFO billing health check ok
+2026-12-14T00:39:00Z INFO billing job 3709 done
+2026-12-14T00:40:00Z INFO billing job 8708 done
+2026-12-14T00:41:00Z WARN billing slow query 2769ms
+2026-12-14T00:42:00Z INFO billing request completed in 2918ms
+2026-12-14T00:43:00Z INFO billing job 4282 done
+2026-12-14T00:44:00Z WARN billing retry attempt 7138 for upstream
+2026-12-14T00:45:00Z INFO billing job 3495 done
+2026-12-14T00:46:00Z INFO billing request completed in 1658ms
+2026-12-14T00:47:00Z INFO billing cache hit ratio 5241%
+2026-12-14T00:48:00Z WARN billing deprecated endpoint called
+2026-12-14T00:49:00Z INFO billing connection pool size 7109
+2026-12-14T00:50:00Z ERROR billing timeout after 5626ms calling upstream
+2026-12-14T00:51:00Z INFO billing job 4044 done
+2026-12-14T00:52:00Z INFO billing request completed in 7810ms
+2026-12-14T00:53:00Z ERROR billing connection refused by db
+2026-12-14T00:54:00Z INFO billing health check ok
+2026-12-14T00:55:00Z INFO billing health check ok
+2026-12-14T00:56:00Z INFO billing health check ok
+2026-12-14T00:57:00Z ERROR billing timeout after 5239ms calling upstream
+2026-12-14T00:58:00Z INFO billing cache hit ratio 6657%
+2026-12-14T00:59:00Z INFO billing request completed in 2409ms
+2026-12-14T01:00:00Z INFO billing health check ok
+2026-12-14T01:01:00Z INFO billing health check ok
+2026-12-14T01:02:00Z WARN billing deprecated endpoint called
+2026-12-14T01:03:00Z INFO billing request completed in 8562ms
+2026-12-14T01:04:00Z INFO billing request completed in 8323ms
+2026-12-14T01:05:00Z INFO billing connection pool size 6935
+2026-12-14T01:06:00Z INFO billing request completed in 4511ms
+2026-12-14T01:07:00Z ERROR billing timeout after 6311ms calling upstream
+2026-12-14T01:08:00Z INFO billing request completed in 3801ms
+2026-12-14T01:09:00Z INFO billing connection pool size 3644
+2026-12-14T01:10:00Z WARN billing deprecated endpoint called
+2026-12-14T01:11:00Z INFO billing connection pool size 4633
+2026-12-14T01:12:00Z INFO billing cache hit ratio 4440%
+2026-12-14T01:13:00Z INFO billing request completed in 2955ms
+2026-12-14T01:14:00Z INFO billing job 4189 done
+2026-12-14T01:15:00Z INFO billing connection pool size 8236
+2026-12-14T01:16:00Z INFO billing connection pool size 3000
+2026-12-14T01:17:00Z INFO billing job 6968 done
+2026-12-14T01:18:00Z INFO billing connection pool size 1045
+2026-12-14T01:19:00Z ERROR billing timeout after 503ms calling upstream
+2026-12-14T01:20:00Z INFO billing job 888 done
+2026-12-14T01:21:00Z INFO billing request completed in 2064ms
+2026-12-14T01:22:00Z INFO billing request completed in 39ms
+2026-12-14T01:23:00Z INFO billing health check ok
+2026-12-14T01:24:00Z WARN billing retry budget nearly exhausted
+2026-12-14T01:25:00Z WARN billing retry attempt 8231 for upstream
+2026-12-14T01:26:00Z INFO billing request completed in 794ms
+2026-12-14T01:27:00Z WARN billing slow query 4195ms
+2026-12-14T01:28:00Z WARN billing deprecated endpoint called
+2026-12-14T01:29:00Z ERROR billing unhandled exception in handler
+2026-12-14T01:30:00Z INFO billing job 4668 done
+2026-12-14T01:31:00Z INFO billing connection pool size 6298
+2026-12-14T01:32:00Z WARN billing slow query 236ms
+2026-12-14T01:33:00Z INFO billing request completed in 1275ms
+2026-12-14T01:34:00Z INFO billing job 2655 done
+2026-12-14T01:35:00Z INFO billing connection pool size 5446
+2026-12-14T01:36:00Z INFO billing job 6235 done
+2026-12-14T01:37:00Z WARN billing slow query 8529ms
+2026-12-14T01:38:00Z INFO billing job 1385 done
+2026-12-14T01:39:00Z ERROR billing connection refused by db
+2026-12-14T01:40:00Z INFO billing connection pool size 8452
+2026-12-14T01:41:00Z INFO billing request completed in 3928ms
+2026-12-14T01:42:00Z INFO billing request completed in 1309ms
+2026-12-14T01:43:00Z WARN billing retry budget nearly exhausted
+2026-12-14T01:44:00Z ERROR billing timeout waiting for lock
+2026-12-14T01:45:00Z INFO billing request completed in 5944ms
+2026-12-14T01:46:00Z ERROR billing unhandled exception in handler
+2026-12-14T01:47:00Z ERROR billing unhandled exception in handler
+2026-12-14T01:48:00Z INFO billing connection pool size 7657
+2026-12-14T01:49:00Z INFO billing job 2072 done
+2026-12-14T01:50:00Z ERROR billing timeout after 8125ms calling upstream
+2026-12-14T01:51:00Z WARN billing slow query 4455ms
+2026-12-14T01:52:00Z INFO billing cache hit ratio 8817%
+2026-12-14T01:53:00Z INFO billing request completed in 568ms
+2026-12-14T01:54:00Z INFO billing health check ok
+2026-12-14T01:55:00Z INFO billing job 556 done
+2026-12-14T01:56:00Z INFO billing request completed in 1073ms
+2026-12-14T01:57:00Z INFO billing health check ok
+2026-12-14T01:58:00Z INFO billing health check ok
+2026-12-14T01:59:00Z WARN billing deprecated endpoint called
+2026-12-14T02:00:00Z INFO billing health check ok
+2026-12-14T02:01:00Z INFO billing connection pool size 2447
+2026-12-14T02:02:00Z INFO billing cache hit ratio 2697%
+2026-12-14T02:03:00Z INFO billing health check ok
+2026-12-14T02:04:00Z INFO billing connection pool size 8378
+2026-12-14T02:05:00Z ERROR billing timeout waiting for lock
+2026-12-14T02:06:00Z INFO billing health check ok
+2026-12-14T02:07:00Z INFO billing request completed in 6494ms
+2026-12-14T02:08:00Z ERROR billing timeout after 5759ms calling upstream
+2026-12-14T02:09:00Z INFO billing job 6109 done
+2026-12-14T02:10:00Z INFO billing cache hit ratio 4769%
+2026-12-14T02:11:00Z WARN billing retry budget nearly exhausted
+2026-12-14T02:12:00Z INFO billing connection pool size 8218
+2026-12-14T02:13:00Z INFO billing job 4678 done
+2026-12-14T02:14:00Z INFO billing health check ok
+2026-12-14T02:15:00Z INFO billing job 7326 done
+2026-12-14T02:16:00Z ERROR billing timeout after 8720ms calling upstream
+2026-12-14T02:17:00Z WARN billing retry budget nearly exhausted
+2026-12-14T02:18:00Z ERROR billing timeout after 6489ms calling upstream
+2026-12-14T02:19:00Z INFO billing connection pool size 5340
+2026-12-14T02:20:00Z INFO billing job 8137 done
+2026-12-14T02:21:00Z INFO billing job 6229 done
+2026-12-14T02:22:00Z WARN billing retry budget nearly exhausted
+2026-12-14T02:23:00Z INFO billing connection pool size 3811
+2026-12-14T02:24:00Z INFO billing cache hit ratio 3199%
+2026-12-14T02:25:00Z INFO billing connection pool size 8474
+2026-12-14T02:26:00Z INFO billing connection pool size 4901
+2026-12-14T02:27:00Z INFO billing cache hit ratio 2762%
+2026-12-14T02:28:00Z INFO billing job 2683 done
+2026-12-14T02:29:00Z INFO billing cache hit ratio 2295%
+2026-12-14T02:30:00Z ERROR billing connection refused by db
+2026-12-14T02:31:00Z INFO billing connection pool size 1567
+2026-12-14T02:32:00Z WARN billing deprecated endpoint called
+2026-12-14T02:33:00Z INFO billing connection pool size 4956
+2026-12-14T02:34:00Z INFO billing job 7688 done
+2026-12-14T02:35:00Z INFO billing job 31 done
+2026-12-14T02:36:00Z INFO billing cache hit ratio 3575%
+2026-12-14T02:37:00Z INFO billing request completed in 8084ms
+2026-12-14T02:38:00Z ERROR billing timeout after 2940ms calling upstream
+2026-12-14T02:39:00Z INFO billing cache hit ratio 4118%
+2026-12-14T02:40:00Z ERROR billing timeout waiting for lock
+2026-12-14T02:41:00Z INFO billing request completed in 74ms
+2026-12-14T02:42:00Z INFO billing job 3140 done
+2026-12-14T02:43:00Z WARN billing retry budget nearly exhausted
+2026-12-14T02:44:00Z WARN billing deprecated endpoint called
+2026-12-14T02:45:00Z INFO billing health check ok
+2026-12-14T02:46:00Z INFO billing health check ok
+2026-12-14T02:47:00Z INFO billing connection pool size 1316
+2026-12-14T02:48:00Z INFO billing cache hit ratio 5981%
+2026-12-14T02:49:00Z INFO billing connection pool size 4579
+2026-12-14T02:50:00Z INFO billing job 4368 done
+2026-12-14T02:51:00Z WARN billing retry attempt 3430 for upstream
+2026-12-14T02:52:00Z INFO billing job 2295 done
+2026-12-14T02:53:00Z ERROR billing timeout after 2195ms calling upstream
+2026-12-14T02:54:00Z WARN billing retry budget nearly exhausted
+2026-12-14T02:55:00Z INFO billing health check ok
+2026-12-14T02:56:00Z INFO billing connection pool size 2866
+2026-12-14T02:57:00Z INFO billing request completed in 4020ms
+2026-12-14T02:58:00Z ERROR billing timeout after 4563ms calling upstream
+2026-12-14T02:59:00Z WARN billing deprecated endpoint called
+2026-12-14T03:00:00Z INFO billing request completed in 7740ms
+2026-12-14T03:01:00Z INFO billing job 6690 done
+2026-12-14T03:02:00Z INFO billing job 7632 done
+2026-12-14T03:03:00Z WARN billing slow query 7144ms
+2026-12-14T03:04:00Z WARN billing deprecated endpoint called
+2026-12-14T03:05:00Z INFO billing request completed in 5304ms
+2026-12-14T03:06:00Z ERROR billing unhandled exception in handler
+2026-12-14T03:07:00Z INFO billing request completed in 7744ms
+2026-12-14T03:08:00Z INFO billing connection pool size 976
+2026-12-14T03:09:00Z INFO billing request completed in 8114ms
+2026-12-14T03:10:00Z WARN billing retry budget nearly exhausted
+2026-12-14T03:11:00Z WARN billing deprecated endpoint called
+2026-12-14T03:12:00Z WARN billing deprecated endpoint called
+2026-12-14T03:13:00Z WARN billing deprecated endpoint called
+2026-12-14T03:14:00Z INFO billing connection pool size 8688
+2026-12-14T03:15:00Z WARN billing deprecated endpoint called
+2026-12-14T03:16:00Z WARN billing retry budget nearly exhausted
+2026-12-14T03:17:00Z WARN billing retry attempt 5863 for upstream
+2026-12-14T03:18:00Z INFO billing job 6640 done
+2026-12-14T03:19:00Z INFO billing job 4543 done
+2026-12-14T03:20:00Z INFO billing job 6443 done
+2026-12-14T03:21:00Z INFO billing health check ok
+2026-12-14T03:22:00Z WARN billing slow query 3237ms
+2026-12-14T03:23:00Z INFO billing cache hit ratio 3154%
+2026-12-14T03:24:00Z INFO billing cache hit ratio 985%
+2026-12-14T03:25:00Z INFO billing health check ok
+2026-12-14T03:26:00Z WARN billing retry budget nearly exhausted
+2026-12-14T03:27:00Z INFO billing job 8272 done
+2026-12-14T03:28:00Z ERROR billing unhandled exception in handler
+2026-12-14T03:29:00Z INFO billing request completed in 1074ms
+2026-12-14T03:30:00Z WARN billing slow query 1217ms
+2026-12-14T03:31:00Z ERROR billing timeout waiting for lock
+2026-12-14T03:32:00Z INFO billing job 1918 done
+2026-12-14T03:33:00Z INFO billing connection pool size 153
+2026-12-14T03:34:00Z INFO billing cache hit ratio 5794%
+2026-12-14T03:35:00Z INFO billing cache hit ratio 147%
+2026-12-14T03:36:00Z ERROR billing unhandled exception in handler
+2026-12-14T03:37:00Z INFO billing job 683 done
+2026-12-14T03:38:00Z INFO billing connection pool size 3051
+2026-12-14T03:39:00Z WARN billing retry budget nearly exhausted
+2026-12-14T03:40:00Z INFO billing request completed in 8674ms
+2026-12-14T03:41:00Z WARN billing retry budget nearly exhausted
+2026-12-14T03:42:00Z INFO billing cache hit ratio 3562%
+2026-12-14T03:43:00Z ERROR billing timeout waiting for lock
+2026-12-14T03:44:00Z INFO billing request completed in 4232ms
+2026-12-14T03:45:00Z INFO billing job 6469 done
+2026-12-14T03:46:00Z INFO billing request completed in 1417ms
+2026-12-14T03:47:00Z WARN billing deprecated endpoint called
+2026-12-14T03:48:00Z INFO billing connection pool size 4393
+2026-12-14T03:49:00Z WARN billing deprecated endpoint called
+2026-12-14T03:50:00Z ERROR billing timeout after 8390ms calling upstream
+2026-12-14T03:51:00Z WARN billing retry attempt 1911 for upstream
+2026-12-14T03:52:00Z INFO billing job 6124 done
+2026-12-14T03:53:00Z INFO billing request completed in 8348ms
+2026-12-14T03:54:00Z INFO billing cache hit ratio 6141%
+2026-12-14T03:55:00Z WARN billing deprecated endpoint called
+2026-12-14T03:56:00Z INFO billing request completed in 3540ms
+2026-12-14T03:57:00Z INFO billing cache hit ratio 5097%
+2026-12-14T03:58:00Z INFO billing job 420 done
+2026-12-14T03:59:00Z INFO billing health check ok
+2026-12-14T04:00:00Z INFO billing request completed in 5909ms
+2026-12-14T04:01:00Z INFO billing connection pool size 5514
+2026-12-14T04:02:00Z INFO billing job 6511 done
+2026-12-14T04:03:00Z INFO billing connection pool size 5062
+2026-12-14T04:04:00Z INFO billing cache hit ratio 4502%
+2026-12-14T04:05:00Z INFO billing job 49 done
+2026-12-14T04:06:00Z INFO billing job 879 done
+2026-12-14T04:07:00Z INFO billing cache hit ratio 6621%
+2026-12-14T04:08:00Z INFO billing connection pool size 6274
+2026-12-14T04:09:00Z INFO billing health check ok
+2026-12-14T04:10:00Z INFO billing cache hit ratio 7615%
+2026-12-14T04:11:00Z INFO billing health check ok
+2026-12-14T04:12:00Z WARN billing retry attempt 6516 for upstream
+2026-12-14T04:13:00Z INFO billing connection pool size 4979
+2026-12-14T04:14:00Z INFO billing request completed in 4051ms
+2026-12-14T04:15:00Z INFO billing connection pool size 4521
+2026-12-14T04:16:00Z WARN billing retry attempt 8446 for upstream
+2026-12-14T04:17:00Z INFO billing cache hit ratio 3796%
+2026-12-14T04:18:00Z INFO billing cache hit ratio 3601%
+2026-12-14T04:19:00Z INFO billing cache hit ratio 1755%
+2026-12-14T04:20:00Z INFO billing health check ok
+2026-12-14T04:21:00Z INFO billing connection pool size 3457
+2026-12-14T04:22:00Z INFO billing cache hit ratio 7712%
+2026-12-14T04:23:00Z ERROR billing unhandled exception in handler
+2026-12-14T04:24:00Z INFO billing connection pool size 7767
+2026-12-14T04:25:00Z WARN billing deprecated endpoint called
+2026-12-14T04:26:00Z INFO billing health check ok
+2026-12-14T04:27:00Z INFO billing cache hit ratio 6174%
+2026-12-14T04:28:00Z ERROR billing connection refused by db
+2026-12-14T04:29:00Z INFO billing request completed in 7437ms
+2026-12-14T04:30:00Z WARN billing retry attempt 243 for upstream
+2026-12-14T04:31:00Z ERROR billing unhandled exception in handler
+2026-12-14T04:32:00Z INFO billing request completed in 6809ms
+2026-12-14T04:33:00Z INFO billing health check ok
+2026-12-14T04:34:00Z INFO billing health check ok
+2026-12-14T04:35:00Z INFO billing connection pool size 6466
+2026-12-14T04:36:00Z INFO billing connection pool size 619
+2026-12-14T04:37:00Z ERROR billing connection refused by db
+2026-12-14T04:38:00Z INFO billing job 2407 done
+2026-12-14T04:39:00Z INFO billing health check ok
+2026-12-14T04:40:00Z INFO billing job 5494 done
+2026-12-14T04:41:00Z INFO billing connection pool size 8155
+2026-12-14T04:42:00Z INFO billing job 5306 done
+2026-12-14T04:43:00Z ERROR billing unhandled exception in handler
+2026-12-14T04:44:00Z INFO billing request completed in 4049ms
+2026-12-14T04:45:00Z INFO billing health check ok
+2026-12-14T04:46:00Z INFO billing health check ok
+2026-12-14T04:47:00Z INFO billing job 3888 done
+2026-12-14T04:48:00Z INFO billing cache hit ratio 2111%
+2026-12-14T04:49:00Z INFO billing connection pool size 833
+2026-12-14T04:50:00Z INFO billing connection pool size 6940
+2026-12-14T04:51:00Z INFO billing request completed in 4544ms
+2026-12-14T04:52:00Z INFO billing health check ok
+2026-12-14T04:53:00Z INFO billing health check ok
+2026-12-14T04:54:00Z INFO billing job 794 done
+2026-12-14T04:55:00Z INFO billing job 5717 done
+2026-12-14T04:56:00Z INFO billing request completed in 8386ms
+2026-12-14T04:57:00Z INFO billing connection pool size 5972
+2026-12-14T04:58:00Z INFO billing job 5807 done
+2026-12-14T04:59:00Z ERROR billing timeout waiting for lock
+2026-12-14T05:00:00Z INFO billing connection pool size 2798
+2026-12-14T05:01:00Z INFO billing request completed in 2297ms
+2026-12-14T05:02:00Z ERROR billing connection refused by db
+2026-12-14T05:03:00Z INFO billing request completed in 3551ms
+2026-12-14T05:04:00Z INFO billing request completed in 1083ms
+2026-12-14T05:05:00Z INFO billing job 5845 done
+2026-12-14T05:06:00Z WARN billing retry budget nearly exhausted
+2026-12-14T05:07:00Z INFO billing connection pool size 7104
+2026-12-14T05:08:00Z INFO billing health check ok
+2026-12-14T05:09:00Z WARN billing deprecated endpoint called
+2026-12-14T05:10:00Z INFO billing job 8443 done
+2026-12-14T05:11:00Z INFO billing job 2980 done
+2026-12-14T05:12:00Z INFO billing cache hit ratio 1491%
+2026-12-14T05:13:00Z INFO billing cache hit ratio 542%
+2026-12-14T05:14:00Z ERROR billing timeout waiting for lock
+2026-12-14T05:15:00Z INFO billing cache hit ratio 8200%
+2026-12-14T05:16:00Z INFO billing request completed in 3789ms
+2026-12-14T05:17:00Z INFO billing health check ok
+2026-12-14T05:18:00Z INFO billing job 2000 done
+2026-12-14T05:19:00Z INFO billing job 6336 done
+2026-12-14T05:20:00Z WARN billing retry budget nearly exhausted
+2026-12-14T05:21:00Z WARN billing retry attempt 7639 for upstream
+2026-12-14T05:22:00Z WARN billing retry attempt 4775 for upstream
+2026-12-14T05:23:00Z INFO billing connection pool size 4208
+2026-12-14T05:24:00Z WARN billing retry budget nearly exhausted
+2026-12-14T05:25:00Z INFO billing job 5680 done
+2026-12-14T05:26:00Z WARN billing retry budget nearly exhausted
+2026-12-14T05:27:00Z INFO billing connection pool size 104
+2026-12-14T05:28:00Z INFO billing cache hit ratio 2208%
+2026-12-14T05:29:00Z INFO billing health check ok
+2026-12-14T05:30:00Z INFO billing health check ok
+2026-12-14T05:31:00Z INFO billing health check ok
+2026-12-14T05:32:00Z INFO billing cache hit ratio 8161%
+2026-12-14T05:33:00Z WARN billing retry budget nearly exhausted
+2026-12-14T05:34:00Z INFO billing connection pool size 8843
+2026-12-14T05:35:00Z ERROR billing timeout after 5230ms calling upstream
+2026-12-14T05:36:00Z WARN billing retry attempt 4247 for upstream
+2026-12-14T05:37:00Z INFO billing request completed in 4583ms
+2026-12-14T05:38:00Z INFO billing job 8374 done
+2026-12-14T05:39:00Z INFO billing job 77 done
+2026-12-14T05:40:00Z INFO billing cache hit ratio 8632%
+2026-12-14T05:41:00Z INFO billing request completed in 4463ms
+2026-12-14T05:42:00Z INFO billing job 8803 done
+2026-12-14T05:43:00Z INFO billing request completed in 8302ms
+2026-12-14T05:44:00Z INFO billing cache hit ratio 1876%
+2026-12-14T05:45:00Z WARN billing retry attempt 2243 for upstream
+2026-12-14T05:46:00Z INFO billing cache hit ratio 4189%
+2026-12-14T05:47:00Z INFO billing job 4214 done
+2026-12-14T05:48:00Z INFO billing request completed in 4014ms
+2026-12-14T05:49:00Z INFO billing job 8948 done
+2026-12-14T05:50:00Z INFO billing job 2661 done
+2026-12-14T05:51:00Z INFO billing health check ok
+2026-12-14T05:52:00Z INFO billing health check ok
+2026-12-14T05:53:00Z INFO billing health check ok
+2026-12-14T05:54:00Z INFO billing health check ok
+2026-12-14T05:55:00Z INFO billing connection pool size 6699
+2026-12-14T05:56:00Z WARN billing deprecated endpoint called
+2026-12-14T05:57:00Z INFO billing job 3440 done
+2026-12-14T05:58:00Z WARN billing deprecated endpoint called
+2026-12-14T05:59:00Z INFO billing health check ok
+2026-12-14T06:00:00Z INFO billing cache hit ratio 7293%
+2026-12-14T06:01:00Z ERROR billing timeout waiting for lock
+2026-12-14T06:02:00Z INFO billing health check ok
+2026-12-14T06:03:00Z WARN billing slow query 2592ms
+2026-12-14T06:04:00Z INFO billing connection pool size 4585
+2026-12-14T06:05:00Z INFO billing cache hit ratio 4599%
+2026-12-14T06:06:00Z INFO billing connection pool size 265
+2026-12-14T06:07:00Z INFO billing job 8635 done
+2026-12-14T06:08:00Z INFO billing job 3238 done
+2026-12-14T06:09:00Z WARN billing slow query 924ms
+2026-12-14T06:10:00Z ERROR billing connection refused by db
+2026-12-14T06:11:00Z INFO billing health check ok
+2026-12-14T06:12:00Z INFO billing request completed in 5267ms
+2026-12-14T06:13:00Z INFO billing job 6572 done
+2026-12-14T06:14:00Z INFO billing job 3926 done
+2026-12-14T06:15:00Z WARN billing slow query 1713ms
+2026-12-14T06:16:00Z ERROR billing timeout after 3250ms calling upstream
+2026-12-14T06:17:00Z WARN billing retry budget nearly exhausted
+2026-12-14T06:18:00Z WARN billing deprecated endpoint called
+2026-12-14T06:19:00Z INFO billing cache hit ratio 4298%
+2026-12-14T06:20:00Z INFO billing health check ok
+2026-12-14T06:21:00Z INFO billing health check ok
+2026-12-14T06:22:00Z INFO billing cache hit ratio 4105%
+2026-12-14T06:23:00Z INFO billing health check ok
+2026-12-14T06:24:00Z WARN billing deprecated endpoint called
+2026-12-14T06:25:00Z INFO billing cache hit ratio 1306%
+2026-12-14T06:26:00Z INFO billing cache hit ratio 2530%
+2026-12-14T06:27:00Z WARN billing retry budget nearly exhausted
+2026-12-14T06:28:00Z ERROR billing unhandled exception in handler
+2026-12-14T06:29:00Z INFO billing connection pool size 5448
+2026-12-14T06:30:00Z INFO billing health check ok
+2026-12-14T06:31:00Z INFO billing job 1664 done
+2026-12-14T06:32:00Z INFO billing job 3176 done
+2026-12-14T06:33:00Z ERROR billing connection refused by db
+2026-12-14T06:34:00Z INFO billing job 7259 done
+2026-12-14T06:35:00Z ERROR billing connection refused by db
+2026-12-14T06:36:00Z INFO billing connection pool size 2898
+2026-12-14T06:37:00Z INFO billing request completed in 2090ms
+2026-12-14T06:38:00Z INFO billing connection pool size 4337
+2026-12-14T06:39:00Z INFO billing request completed in 258ms

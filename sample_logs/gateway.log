@@ -1,0 +1,400 @@
+2026-12-14T00:00:00Z INFO gateway connection pool size 8844
+2026-12-14T00:01:00Z INFO gateway connection pool size 3079
+2026-12-14T00:02:00Z WARN gateway slow query 5597ms
+2026-12-14T00:03:00Z INFO gateway cache hit ratio 6057%
+2026-12-14T00:04:00Z INFO gateway cache hit ratio 104%
+2026-12-14T00:05:00Z INFO gateway request completed in 2095ms
+2026-12-14T00:06:00Z INFO gateway connection pool size 5320
+2026-12-14T00:07:00Z INFO gateway request completed in 1932ms
+2026-12-14T00:08:00Z INFO gateway health check ok
+2026-12-14T00:09:00Z WARN gateway retry budget nearly exhausted
+2026-12-14T00:10:00Z INFO gateway request completed in 6386ms
+2026-12-14T00:11:00Z INFO gateway health check ok
+2026-12-14T00:12:00Z INFO gateway cache hit ratio 7997%
+2026-12-14T00:13:00Z WARN gateway deprecated endpoint called
+2026-12-14T00:14:00Z INFO gateway cache hit ratio 7662%
+2026-12-14T00:15:00Z INFO gateway health check ok
+2026-12-14T00:16:00Z WARN gateway retry attempt 7600 for upstream
+2026-12-14T00:17:00Z INFO gateway connection pool size 5857
+2026-12-14T00:18:00Z INFO gateway connection pool size 5333
+2026-12-14T00:19:00Z INFO gateway health check ok
+2026-12-14T00:20:00Z WARN gateway deprecated endpoint called
+2026-12-14T00:21:00Z INFO gateway health check ok
+2026-12-14T00:22:00Z INFO gateway health check ok
+2026-12-14T00:23:00Z INFO gateway job 3586 done
+2026-12-14T00:24:00Z INFO gateway job 8085 done
+2026-12-14T00:25:00Z INFO gateway request completed in 3576ms
+2026-12-14T00:26:00Z INFO gateway request completed in 1365ms
+2026-12-14T00:27:00Z INFO gateway connection pool size 8143
+2026-12-14T00:28:00Z WARN gateway deprecated endpoint called
+2026-12-14T00:29:00Z INFO gateway request completed in 1633ms
+2026-12-14T00:30:00Z INFO gateway connection pool size 3432
+2026-12-14T00:31:00Z INFO gateway connection pool size 455
+2026-12-14T00:32:00Z INFO gateway job 8496 done
+2026-12-14T00:33:00Z INFO gateway connection pool size 628
+2026-12-14T00:34:00Z WARN gateway deprecated endpoint called
+2026-12-14T00:35:00Z ERROR gateway timeout waiting for lock
+2026-12-14T00:36:00Z INFO gateway request completed in 514ms
+2026-12-14T00:37:00Z INFO gateway cache hit ratio 8274%
+2026-12-14T00:38:00Z INFO gateway connection pool size 5812
+2026-12-14T00:39:00Z ERROR gateway unhandled exception in handler
+2026-12-14T00:40:00Z INFO gateway job 4064 done
+2026-12-14T00:41:00Z WARN gateway slow query 4177ms
+2026-12-14T00:42:00Z INFO gateway request completed in 181ms
+2026-12-14T00:43:00Z INFO gateway request completed in 5169ms
+2026-12-14T00:44:00Z INFO gateway request completed in 2257ms
+2026-12-14T00:45:00Z INFO gateway cache hit ratio 274%
+2026-12-14T00:46:00Z INFO gateway job 7388 done
+2026-12-14T00:47:00Z INFO gateway connection pool size 1691
+2026-12-14T00:48:00Z INFO gateway job 3898 done
+2026-12-14T00:49:00Z INFO gateway request completed in 8967ms
+2026-12-14T00:50:00Z INFO gateway job 8363 done
+2026-12-14T00:51:00Z INFO gateway connection pool size 5860
+2026-12-14T00:52:00Z WARN gateway deprecated endpoint called
+2026-12-14T00:53:00Z INFO gateway cache hit ratio 3781%
+2026-12-14T00:54:00Z WARN gateway deprecated endpoint called
+2026-12-14T00:55:00Z INFO gateway health check ok
+2026-12-14T00:56:00Z INFO gateway job 5650 done
+2026-12-14T00:57:00Z INFO gateway connection pool size 2843
+2026-12-14T00:58:00Z INFO gateway job 1572 done
+2026-12-14T00:59:00Z WARN gateway deprecated endpoint called
+2026-12-14T01:00:00Z INFO gateway cache hit ratio 7948%
+2026-12-14T01:01:00Z WARN gateway deprecated endpoint called
+2026-12-14T01:02:00Z ERROR gateway connection refused by db
+2026-12-14T01:03:00Z INFO gateway job 945 done
+2026-12-14T01:04:00Z ERROR gateway unhandled exception in handler
+2026-12-14T01:05:00Z INFO gateway cache hit ratio 3926%
+2026-12-14T01:06:00Z INFO gateway connection pool size 2964
+2026-12-14T01:07:00Z WARN gateway retry budget nearly exhausted
+2026-12-14T01:08:00Z INFO gateway request completed in 5784ms
+2026-12-14T01:09:00Z INFO gateway connection pool size 842
+2026-12-14T01:10:00Z INFO gateway connection pool size 1463
+2026-12-14T01:11:00Z INFO gateway request completed in 8345ms
+2026-12-14T01:12:00Z INFO gateway connection pool size 5971
+2026-12-14T01:13:00Z WARN gateway slow query 8747ms
+2026-12-14T01:14:00Z INFO gateway request completed in 252ms
+2026-12-14T01:15:00Z INFO gateway request completed in 6679ms
+2026-12-14T01:16:00Z ERROR gateway timeout waiting for lock
+2026-12-14T01:17:00Z INFO gateway cache hit ratio 4599%
+2026-12-14T01:18:00Z WARN gateway retry budget nearly exhausted
+2026-12-14T01:19:00Z INFO gateway cache hit ratio 6709%
+2026-12-14T01:20:00Z INFO gateway request completed in 6763ms
+2026-12-14T01:21:00Z WARN gateway slow query 7358ms
+2026-12-14T01:22:00Z INFO gateway connection pool size 1662
+2026-12-14T01:23:00Z INFO gateway request completed in 766ms
+2026-12-14T01:24:00Z INFO gateway connection pool size 8076
+2026-12-14T01:25:00Z ERROR gateway connection refused by db
+2026-12-14T01:26:00Z INFO gateway health check ok
+2026-12-14T01:27:00Z INFO gateway connection pool size 5795
+2026-12-14T01:28:00Z INFO gateway request completed in 1108ms
+2026-12-14T01:29:00Z INFO gateway request completed in 6691ms
+2026-12-14T01:30:00Z INFO gateway health check ok
+2026-12-14T01:31:00Z WARN gateway retry attempt 3142 for upstream
+2026-12-14T01:32:00Z INFO gateway cache hit ratio 4777%
+2026-12-14T01:33:00Z INFO gateway health check ok
+2026-12-14T01:34:00Z INFO gateway request completed in 1293ms
+2026-12-14T01:35:00Z INFO gateway cache hit ratio 2197%
+2026-12-14T01:36:00Z ERROR gateway unhandled exception in handler
+2026-12-14T01:37:00Z WARN gateway retry attempt 7737 for upstream
+2026-12-14T01:38:00Z INFO gateway cache hit ratio 1947%
+2026-12-14T01:39:00Z ERROR gateway timeout waiting for lock
+2026-12-14T01:40:00Z INFO gateway connection pool size 4499
+2026-12-14T01:41:00Z WARN gateway slow query 6707ms
+2026-12-14T01:42:00Z INFO gateway cache hit ratio 6753%
+2026-12-14T01:43:00Z INFO gateway health check ok
+2026-12-14T01:44:00Z ERROR gateway timeout after 7204ms calling upstream
+2026-12-14T01:45:00Z ERROR gateway unhandled exception in handler
+2026-12-14T01:46:00Z WARN gateway retry budget nearly exhausted
+2026-12-14T01:47:00Z INFO gateway request completed in 8266ms
+2026-12-14T01:48:00Z INFO gateway health check ok
+2026-12-14T01:49:00Z ERROR gateway timeout waiting for lock
+2026-12-14T01:50:00Z INFO gateway health check ok
+2026-12-14T01:51:00Z INFO gateway request completed in 3174ms
+2026-12-14T01:52:00Z INFO gateway health check ok
+2026-12-14T01:53:00Z INFO gateway cache hit ratio 4942%
+2026-12-14T01:54:00Z INFO gateway cache hit ratio 5863%
+2026-12-14T01:55:00Z INFO gateway cache hit ratio 2320%
+2026-12-14T01:56:00Z WARN gateway retry attempt 7563 for upstream
+2026-12-14T01:57:00Z INFO gateway connection pool size 3455
+2026-12-14T01:58:00Z INFO gateway connection pool size 2739
+2026-12-14T01:59:00Z INFO gateway job 7769 done
+2026-12-14T02:00:00Z INFO gateway job 5202 done
+2026-12-14T02:01:00Z INFO gateway job 1335 done
+2026-12-14T02:02:00Z ERROR gateway connection refused by db
+2026-12-14T02:03:00Z INFO gateway connection pool size 8418
+2026-12-14T02:04:00Z INFO gateway request completed in 7138ms
+2026-12-14T02:05:00Z ERROR gateway timeout waiting for lock
+2026-12-14T02:06:00Z INFO gateway request completed in 423ms
+2026-12-14T02:07:00Z ERROR gateway timeout waiting for lock
+2026-12-14T02:08:00Z ERROR gateway timeout after 2129ms calling upstream
+2026-12-14T02:09:00Z INFO gateway cache hit ratio 8652%
+2026-12-14T02:10:00Z INFO gateway job 4807 done
+2026-12-14T02:11:00Z INFO gateway health check ok
+2026-12-14T02:12:00Z INFO gateway connection pool size 8771
+2026-12-14T02:13:00Z INFO gateway request completed in 5361ms
+2026-12-14T02:14:00Z INFO gateway cache hit ratio 8058%
+2026-12-14T02:15:00Z INFO gateway cache hit ratio 5239%
+2026-12-14T02:16:00Z WARN gateway retry attempt 8098 for upstream
+2026-12-14T02:17:00Z WARN gateway deprecated endpoint called
+2026-12-14T02:18:00Z INFO gateway request completed in 1907ms
+2026-12-14T02:19:00Z WARN gateway slow query 2841ms
+2026-12-14T02:20:00Z INFO gateway connection pool size 5728
+2026-12-14T02:21:00Z WARN gateway retry attempt 2245 for upstream
+2026-12-14T02:22:00Z WARN gateway retry attempt 8681 for upstream
+2026-12-14T02:23:00Z WARN gateway retry budget nearly exhausted
+2026-12-14T02:24:00Z INFO gateway connection pool size 4377
+2026-12-14T02:25:00Z INFO gateway health check ok
+2026-12-14T02:26:00Z INFO gateway cache hit ratio 230%
+2026-12-14T02:27:00Z INFO gateway cache hit ratio 3326%
+2026-12-14T02:28:00Z INFO gateway request completed in 5540ms
+2026-12-14T02:29:00Z INFO gateway request completed in 1862ms
+2026-12-14T02:30:00Z INFO gateway job 4107 done
+2026-12-14T02:31:00Z INFO gateway request completed in 3047ms
+2026-12-14T02:32:00Z WARN gateway deprecated endpoint called
+2026-12-14T02:33:00Z INFO gateway health check ok
+2026-12-14T02:34:00Z INFO gateway connection pool size 8089
+2026-12-14T02:35:00Z WARN gateway retry budget nearly exhausted
+2026-12-14T02:36:00Z ERROR gateway unhandled exception in handler
+2026-12-14T02:37:00Z INFO gateway health check ok
+2026-12-14T02:38:00Z INFO gateway cache hit ratio 5505%
+2026-12-14T02:39:00Z WARN gateway slow query 8525ms
+2026-12-14T02:40:00Z INFO gateway connection pool size 4753
+2026-12-14T02:41:00Z INFO gateway health check ok
+2026-12-14T02:42:00Z INFO gateway job 2607 done
+2026-12-14T02:43:00Z ERROR gateway timeout after 8390ms calling upstream
+2026-12-14T02:44:00Z INFO gateway request completed in 5874ms
+2026-12-14T02:45:00Z INFO gateway connection pool size 5849
+2026-12-14T02:46:00Z INFO gateway job 5547 done
+2026-12-14T02:47:00Z INFO gateway connection pool size 1909
+2026-12-14T02:48:00Z WARN gateway slow query 8490ms
+2026-12-14T02:49:00Z INFO gateway job 2625 done
+2026-12-14T02:50:00Z INFO gateway connection pool size 4899
+2026-12-14T02:51:00Z INFO gateway cache hit ratio 7047%
+2026-12-14T02:52:00Z WARN gateway deprecated endpoint called
+2026-12-14T02:53:00Z INFO gateway connection pool size 7720
+2026-12-14T02:54:00Z INFO gateway job 5371 done
+2026-12-14T02:55:00Z INFO gateway health check ok
+2026-12-14T02:56:00Z WARN gateway retry attempt 3431 for upstream
+2026-12-14T02:57:00Z INFO gateway cache hit ratio 7237%
+2026-12-14T02:58:00Z WARN gateway retry attempt 6203 for upstream
+2026-12-14T02:59:00Z INFO gateway request completed in 6413ms
+2026-12-14T03:00:00Z INFO gateway job 446 done
+2026-12-14T03:01:00Z WARN gateway retry attempt 1636 for upstream
+2026-12-14T03:02:00Z INFO gateway cache hit ratio 4016%
+2026-12-14T03:03:00Z INFO gateway cache hit ratio 5963%
+2026-12-14T03:04:00Z WARN gateway slow query 3851ms
+2026-12-14T03:05:00Z INFO gateway job 7058 done
+2026-12-14T03:06:00Z INFO gateway cache hit ratio 938%
+2026-12-14T03:07:00Z WARN gateway deprecated endpoint called
+2026-12-14T03:08:00Z ERROR gateway connection refused by db
+2026-12-14T03:09:00Z INFO gateway job 6055 done
+2026-12-14T03:10:00Z INFO gateway connection pool size 6653
+2026-12-14T03:11:00Z INFO gateway connection pool size 3399
+2026-12-14T03:12:00Z INFO gateway job 4013 done
+2026-12-14T03:13:00Z INFO gateway health check ok
+2026-12-14T03:14:00Z INFO gateway connection pool size 5163
+2026-12-14T03:15:00Z INFO gateway job 4760 done
+2026-12-14T03:16:00Z WARN gateway deprecated endpoint called
+2026-12-14T03:17:00Z ERROR gateway unhandled exception in handler
+2026-12-14T03:18:00Z INFO gateway health check ok
+2026-12-14T03:19:00Z INFO gateway cache hit ratio 2471%
+2026-12-14T03:20:00Z WARN gateway deprecated endpoint called
+2026-12-14T03:21:00Z INFO gateway job 8780 done
+2026-12-14T03:22:00Z WARN gateway slow query 2788ms
+2026-12-14T03:23:00Z INFO gateway cache hit ratio 5662%
+2026-12-14T03:24:00Z ERROR gateway timeout after 8502ms calling upstream
+2026-12-14T03:25:00Z INFO gateway cache hit ratio 2450%
+2026-12-14T03:26:00Z INFO gateway request completed in 2647ms
+2026-12-14T03:27:00Z ERROR gateway connection refused by db
+2026-12-14T03:28:00Z ERROR gateway unhandled exception in handler
+2026-12-14T03:29:00Z INFO gateway request completed in 6008ms
+2026-12-14T03:30:00Z ERROR gateway unhandled exception in handler
+2026-12-14T03:31:00Z WARN gateway slow query 4703ms
+2026-12-14T03:32:00Z INFO gateway request completed in 3678ms
+2026-12-14T03:33:00Z INFO gateway cache hit ratio 454%
+2026-12-14T03:34:00Z INFO gateway request completed in 8015ms
+2026-12-14T03:35:00Z INFO gateway connection pool size 4852
+2026-12-14T03:36:00Z INFO gateway connection pool size 3493
+2026-12-14T03:37:00Z INFO gateway cache hit ratio 350%
+2026-12-14T03:38:00Z INFO gateway job 7624 done
+2026-12-14T03:39:00Z INFO gateway job 8411 done
+2026-12-14T03:40:00Z INFO gateway health check ok
+2026-12-14T03:41:00Z INFO gateway connection pool size 8883
+2026-12-14T03:42:00Z INFO gateway connection pool size 3274
+2026-12-14T03:43:00Z INFO gateway job 5044 done
+2026-12-14T03:44:00Z INFO gateway health check ok
+2026-12-14T03:45:00Z WARN gateway retry budget nearly exhausted
+2026-12-14T03:46:00Z ERROR gateway unhandled exception in handler
+2026-12-14T03:47:00Z INFO gateway connection pool size 8313
+2026-12-14T03:48:00Z WARN gateway retry attempt 7879 for upstream
+2026-12-14T03:49:00Z INFO gateway request completed in 3542ms
+2026-12-14T03:50:00Z INFO gateway cache hit ratio 4659%
+2026-12-14T03:51:00Z INFO gateway cache hit ratio 654%
+2026-12-14T03:52:00Z WARN gateway slow query 2632ms
+2026-12-14T03:53:00Z INFO gateway connection pool size 5016
+2026-12-14T03:54:00Z INFO gateway connection pool size 8350
+2026-12-14T03:55:00Z INFO gateway request completed in 4886ms
+2026-12-14T03:56:00Z ERROR gateway timeout waiting for lock
+2026-12-14T03:57:00Z INFO gateway request completed in 126ms
+2026-12-14T03:58:00Z INFO gateway cache hit ratio 8538%
+2026-12-14T03:59:00Z ERROR gateway timeout waiting for lock
+2026-12-14T04:00:00Z INFO gateway cache hit ratio 2438%
+2026-12-14T04:01:00Z INFO gateway health check ok
+2026-12-14T04:02:00Z WARN gateway retry attempt 6348 for upstream
+2026-12-14T04:03:00Z INFO gateway connection pool size 8453
+2026-12-14T04:04:00Z ERROR gateway connection refused by db
+2026-12-14T04:05:00Z INFO gateway request completed in 230ms
+2026-12-14T04:06:00Z INFO gateway connection pool size 6875
+2026-12-14T04:07:00Z ERROR gateway unhandled exception in handler
+2026-12-14T04:08:00Z ERROR gateway connection refused by db
+2026-12-14T04:09:00Z WARN gateway deprecated endpoint called
+2026-12-14T04:10:00Z WARN gateway retry budget nearly exhausted
+2026-12-14T04:11:00Z INFO gateway job 1258 done
+2026-12-14T04:12:00Z WARN gateway retry attempt 4517 for upstream
+2026-12-14T04:13:00Z INFO gateway job 5172 done
+2026-12-14T04:14:00Z INFO gateway health check ok
+2026-12-14T04:15:00Z INFO gateway job 926 done
+2026-12-14T04:16:00Z INFO gateway request completed in 3338ms
+2026-12-14T04:17:00Z WARN gateway retry attempt 2650 for upstream
+2026-12-14T04:18:00Z INFO gateway job 7829 done
+2026-12-14T04:19:00Z INFO gateway connection pool size 1518
+2026-12-14T04:20:00Z INFO gateway cache hit ratio 235%
+2026-12-14T04:21:00Z ERROR gateway connection refused by db
+2026-12-14T04:22:00Z INFO gateway connection pool size 4813
+2026-12-14T04:23:00Z ERROR gateway timeout waiting for lock
+2026-12-14T04:24:00Z INFO gateway request completed in 7589ms
+2026-12-14T04:25:00Z INFO gateway request completed in 4651ms
+2026-12-14T04:26:00Z ERROR gateway timeout after 892ms calling upstream
+2026-12-14T04:27:00Z ERROR gateway timeout after 4792ms calling upstream
+2026-12-14T04:28:00Z ERROR gateway unhandled exception in handler
+2026-12-14T04:29:00Z WARN gateway slow query 5247ms
+2026-12-14T04:30:00Z INFO gateway request completed in 4918ms
+2026-12-14T04:31:00Z INFO gateway request completed in 3041ms
+2026-12-14T04:32:00Z WARN gateway retry budget nearly exhausted
+2026-12-14T04:33:00Z INFO gateway job 8973 done
+2026-12-14T04:34:00Z INFO gateway request completed in 7001ms
+2026-12-14T04:35:00Z INFO gateway cache hit ratio 1166%
+2026-12-14T04:36:00Z INFO gateway job 3384 done
+2026-12-14T04:37:00Z INFO gateway job 2068 done
+2026-12-14T04:38:00Z ERROR gateway connection refused by db
+2026-12-14T04:39:00Z INFO gateway health check ok
+2026-12-14T04:40:00Z INFO gateway connection pool size 4597
+2026-12-14T04:41:00Z INFO gateway request completed in 2047ms
+2026-12-14T04:42:00Z INFO gateway connection pool size 32
+2026-12-14T04:43:00Z INFO gateway job 8950 done
+2026-12-14T04:44:00Z INFO gateway job 4255 done
+2026-12-14T04:45:00Z INFO gateway request completed in 4854ms
+2026-12-14T04:46:00Z INFO gateway cache hit ratio 2660%
+2026-12-14T04:47:00Z WARN gateway slow query 1787ms
+2026-12-14T04:48:00Z ERROR gateway unhandled exception in handler
+2026-12-14T04:49:00Z ERROR gateway timeout after 5323ms calling upstream
+2026-12-14T04:50:00Z INFO gateway connection pool size 8260
+2026-12-14T04:51:00Z INFO gateway cache hit ratio 1469%
+2026-12-14T04:52:00Z INFO gateway request completed in 4302ms
+2026-12-14T04:53:00Z ERROR gateway connection refused by db
+2026-12-14T04:54:00Z INFO gateway job 4087 done
+2026-12-14T04:55:00Z INFO gateway job 1865 done
+2026-12-14T04:56:00Z INFO gateway job 8837 done
+2026-12-14T04:57:00Z ERROR gateway timeout waiting for lock
+2026-12-14T04:58:00Z INFO gateway health check ok
+2026-12-14T04:59:00Z INFO gateway health check ok
+2026-12-14T05:00:00Z WARN gateway retry attempt 2335 for upstream
+2026-12-14T05:01:00Z INFO gateway job 6987 done
+2026-12-14T05:02:00Z WARN gateway slow query 3371ms
+2026-12-14T05:03:00Z INFO gateway health check ok
+2026-12-14T05:04:00Z INFO gateway request completed in 8369ms
+2026-12-14T05:05:00Z INFO gateway health check ok
+2026-12-14T05:06:00Z ERROR gateway unhandled exception in handler
+2026-12-14T05:07:00Z INFO gateway job 7213 done
+2026-12-14T05:08:00Z INFO gateway connection pool size 938
+2026-12-14T05:09:00Z WARN gateway retry budget nearly exhausted
+2026-12-14T05:10:00Z INFO gateway job 105 done
+2026-12-14T05:11:00Z INFO gateway job 2253 done
+2026-12-14T05:12:00Z ERROR gateway timeout waiting for lock
+2026-12-14T05:13:00Z INFO gateway job 7877 done
+2026-12-14T05:14:00Z WARN gateway retry budget nearly exhausted
+2026-12-14T05:15:00Z INFO gateway health check ok
+2026-12-14T05:16:00Z WARN gateway deprecated endpoint called
+2026-12-14T05:17:00Z ERROR gateway timeout waiting for lock
+2026-12-14T05:18:00Z INFO gateway cache hit ratio 4757%
+2026-12-14T05:19:00Z INFO gateway job 752 done
+2026-12-14T05:20:00Z INFO gateway health check ok
+2026-12-14T05:21:00Z INFO gateway connection pool size 238
+2026-12-14T05:22:00Z INFO gateway health check ok
+2026-12-14T05:23:00Z INFO gateway job 2961 done
+2026-12-14T05:24:00Z INFO gateway cache hit ratio 6198%
+2026-12-14T05:25:00Z INFO gateway cache hit ratio 7632%
+2026-12-14T05:26:00Z WARN gateway slow query 1228ms
+2026-12-14T05:27:00Z WARN gateway slow query 2790ms
+2026-12-14T05:28:00Z INFO gateway job 929 done
+2026-12-14T05:29:00Z INFO gateway request completed in 6834ms
+2026-12-14T05:30:00Z INFO gateway job 2355 done
+2026-12-14T05:31:00Z INFO gateway job 1370 done
+2026-12-14T05:32:00Z INFO gateway health check ok
+2026-12-14T05:33:00Z INFO gateway cache hit ratio 6657%
+2026-12-14T05:34:00Z INFO gateway job 989 done
+2026-12-14T05:35:00Z INFO gateway request completed in 5907ms
+2026-12-14T05:36:00Z INFO gateway cache hit ratio 1581%
+2026-12-14T05:37:00Z INFO gateway request completed in 8972ms
+2026-12-14T05:38:00Z WARN gateway slow query 1234ms
+2026-12-14T05:39:00Z INFO gateway request completed in 5864ms
+2026-12-14T05:40:00Z WARN gateway retry attempt 185 for upstream
+2026-12-14T05:41:00Z INFO gateway health check ok
+2026-12-14T05:42:00Z INFO gateway connection pool size 622
+2026-12-14T05:43:00Z INFO gateway cache hit ratio 6958%
+2026-12-14T05:44:00Z WARN gateway retry attempt 2043 for upstream
+2026-12-14T05:45:00Z INFO gateway request completed in 4980ms
+2026-12-14T05:46:00Z INFO gateway request completed in 229ms
+2026-12-14T05:47:00Z WARN gateway retry attempt 1787 for upstream
+2026-12-14T05:48:00Z WARN gateway deprecated endpoint called
+2026-12-14T05:49:00Z INFO gateway cache hit ratio 3779%
+2026-12-14T05:50:00Z INFO gateway cache hit ratio 3643%
+2026-12-14T05:51:00Z INFO gateway health check ok
+2026-12-14T05:52:00Z INFO gateway job 908 done
+2026-12-14T05:53:00Z WARN gateway retry attempt 6066 for upstream
+2026-12-14T05:54:00Z INFO gateway request completed in 8782ms
+2026-12-14T05:55:00Z INFO gateway request completed in 7984ms
+2026-12-14T05:56:00Z INFO gateway request completed in 8525ms
+2026-12-14T05:57:00Z WARN gateway retry attempt 1226 for upstream
+2026-12-14T05:58:00Z INFO gateway cache hit ratio 8034%
+2026-12-14T05:59:00Z INFO gateway request completed in 2892ms
+2026-12-14T06:00:00Z WARN gateway deprecated endpoint called
+2026-12-14T06:01:00Z INFO gateway health check ok
+2026-12-14T06:02:00Z INFO gateway job 996 done
+2026-12-14T06:03:00Z INFO gateway cache hit ratio 550%
+2026-12-14T06:04:00Z INFO gateway request completed in 6049ms
+2026-12-14T06:05:00Z INFO gateway connection pool size 1515
+2026-12-14T06:06:00Z INFO gateway connection pool size 4222
+2026-12-14T06:07:00Z ERROR gateway timeout waiting for lock
+2026-12-14T06:08:00Z WARN gateway retry attempt 6413 for upstream
+2026-12-14T06:09:00Z INFO gateway connection pool size 4822
+2026-12-14T06:10:00Z INFO gateway request completed in 5439ms
+2026-12-14T06:11:00Z INFO gateway request completed in 5037ms
+2026-12-14T06:12:00Z ERROR gateway connection refused by db
+2026-12-14T06:13:00Z WARN gateway deprecated endpoint called
+2026-12-14T06:14:00Z INFO gateway cache hit ratio 2442%
+2026-12-14T06:15:00Z INFO gateway job 860 done
+2026-12-14T06:16:00Z ERROR gateway connection refused by db
+2026-12-14T06:17:00Z INFO gateway cache hit ratio 8314%
+2026-12-14T06:18:00Z INFO gateway connection pool size 8966
+2026-12-14T06:19:00Z INFO gateway job 7621 done
+2026-12-14T06:20:00Z INFO gateway cache hit ratio 6776%
+2026-12-14T06:21:00Z INFO gateway request completed in 5651ms
+2026-12-14T06:22:00Z INFO gateway cache hit ratio 4112%
+2026-12-14T06:23:00Z WARN gateway deprecated endpoint called
+2026-12-14T06:24:00Z INFO gateway health check ok
+2026-12-14T06:25:00Z INFO gateway request completed in 5638ms
+2026-12-14T06:26:00Z INFO gateway cache hit ratio 7008%
+2026-12-14T06:27:00Z WARN gateway retry budget nearly exhausted
+2026-12-14T06:28:00Z INFO gateway request completed in 2490ms
+2026-12-14T06:29:00Z WARN gateway retry attempt 5213 for upstream
+2026-12-14T06:30:00Z WARN gateway deprecated endpoint called
+2026-12-14T06:31:00Z WARN gateway retry attempt 8051 for upstream
+2026-12-14T06:32:00Z WARN gateway retry attempt 7431 for upstream
+2026-12-14T06:33:00Z INFO gateway request completed in 2648ms
+2026-12-14T06:34:00Z INFO gateway request completed in 3829ms
+2026-12-14T06:35:00Z WARN gateway slow query 2620ms
+2026-12-14T06:36:00Z INFO gateway job 3318 done
+2026-12-14T06:37:00Z INFO gateway cache hit ratio 3873%
+2026-12-14T06:38:00Z INFO gateway connection pool size 286
+2026-12-14T06:39:00Z INFO gateway connection pool size 888

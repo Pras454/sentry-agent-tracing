@@ -1,0 +1,755 @@
+{
+  "trace_id": "86f5d7139af0413da595c3a787a2f96e",
+  "trace_name": "log-audit-naive",
+  "summary": {
+    "trace_id": "86f5d7139af0413da595c3a787a2f96e",
+    "trace_name": "log-audit-naive",
+    "total_spans": 43,
+    "tool_calls": 40,
+    "tool_calls_by_name": {
+      "list_files": 5,
+      "read_file": 30,
+      "search_pattern": 5
+    },
+    "duplicate_tool_calls": {
+      "list_files:ad2e2423ce0d": 5,
+      "read_file:32290f5f643d": 5,
+      "read_file:f9595057832b": 5,
+      "read_file:ab34ffd5ecfe": 5,
+      "read_file:08cccf1b70c4": 5,
+      "read_file:57eed84d98cd": 5,
+      "read_file:22d7db69e49c": 5
+    },
+    "duplicate_tool_call_count": 28,
+    "model_calls": 2,
+    "est_input_tokens": 168685,
+    "est_output_tokens": 62,
+    "bytes_read": 674455,
+    "duration_ms": 12.057,
+    "errors": 0
+  },
+  "spans": [
+    {
+      "span_id": "5cdafd83bee84668",
+      "parent_id": null,
+      "name": "agent.log_audit",
+      "kind": "agent",
+      "start_ms": 0.036,
+      "end_ms": 12.057,
+      "status": "ok",
+      "attributes": {
+        "agent.name": "log-audit-agent",
+        "agent.mode": "naive",
+        "agent.task": "Audit the service logs: count error/warning signatures per pattern."
+      },
+      "duration_ms": 12.021
+    },
+    {
+      "span_id": "c8c5bb664956414f",
+      "parent_id": "5cdafd83bee84668",
+      "name": "model.plan",
+      "kind": "model",
+      "start_ms": 0.09,
+      "end_ms": 0.107,
+      "status": "ok",
+      "attributes": {
+        "gen_ai.system": "local-deterministic-planner",
+        "gen_ai.request.model": "local-planner-v1",
+        "gen_ai.operation.name": "chat",
+        "token_estimate": true,
+        "model.purpose": "plan",
+        "gen_ai.usage.input_tokens": 38,
+        "gen_ai.usage.output_tokens": 21,
+        "model.input_chars": 152,
+        "model.output_chars": 86
+      },
+      "duration_ms": 0.017
+    },
+    {
+      "span_id": "c0aa8757a22541c9",
+      "parent_id": "5cdafd83bee84668",
+      "name": "list_files",
+      "kind": "tool",
+      "start_ms": 0.241,
+      "end_ms": 0.332,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "list_files",
+        "tool.args_hash": "ad2e2423ce0d",
+        "tool.result_count": 6
+      },
+      "duration_ms": 0.091
+    },
+    {
+      "span_id": "20423872d6fc4b8c",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 0.377,
+      "end_ms": 0.521,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "32290f5f643d",
+        "tool.args.name": "api.log",
+        "tool.result_bytes": 21157,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.144
+    },
+    {
+      "span_id": "b53d65b06dcb47ac",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 0.559,
+      "end_ms": 0.659,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "f9595057832b",
+        "tool.args.name": "auth.log",
+        "tool.result_bytes": 21690,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.1
+    },
+    {
+      "span_id": "c0fac1fd02fa462d",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 0.687,
+      "end_ms": 0.81,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "ab34ffd5ecfe",
+        "tool.args.name": "billing.log",
+        "tool.result_bytes": 22858,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.123
+    },
+    {
+      "span_id": "0809fa8add184567",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 0.84,
+      "end_ms": 0.958,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "08cccf1b70c4",
+        "tool.args.name": "gateway.log",
+        "tool.result_bytes": 23031,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.118
+    },
+    {
+      "span_id": "b7b8910e36b6417c",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 0.983,
+      "end_ms": 1.116,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "57eed84d98cd",
+        "tool.args.name": "scheduler.log",
+        "tool.result_bytes": 23578,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.133
+    },
+    {
+      "span_id": "81e7d30891ee4d38",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 1.141,
+      "end_ms": 1.241,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "22d7db69e49c",
+        "tool.args.name": "worker.log",
+        "tool.result_bytes": 22577,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.1
+    },
+    {
+      "span_id": "294f7b5e63d94422",
+      "parent_id": "5cdafd83bee84668",
+      "name": "search_pattern",
+      "kind": "tool",
+      "start_ms": 1.294,
+      "end_ms": 2.432,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "search_pattern",
+        "tool.args_hash": "b98bef33d4f3",
+        "tool.args.pattern": "ERROR",
+        "tool.result_count": 235
+      },
+      "duration_ms": 1.138
+    },
+    {
+      "span_id": "062bbb914b4f4380",
+      "parent_id": "5cdafd83bee84668",
+      "name": "list_files",
+      "kind": "tool",
+      "start_ms": 2.481,
+      "end_ms": 2.536,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "list_files",
+        "tool.args_hash": "ad2e2423ce0d",
+        "tool.result_count": 6
+      },
+      "duration_ms": 0.055
+    },
+    {
+      "span_id": "7a66f76f768d4de1",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 2.562,
+      "end_ms": 2.664,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "32290f5f643d",
+        "tool.args.name": "api.log",
+        "tool.result_bytes": 21157,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.102
+    },
+    {
+      "span_id": "56c7ef0ef4ab49c6",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 2.691,
+      "end_ms": 2.774,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "f9595057832b",
+        "tool.args.name": "auth.log",
+        "tool.result_bytes": 21690,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.083
+    },
+    {
+      "span_id": "f4a2011ec09743f2",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 2.796,
+      "end_ms": 2.889,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "ab34ffd5ecfe",
+        "tool.args.name": "billing.log",
+        "tool.result_bytes": 22858,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.093
+    },
+    {
+      "span_id": "3f3b7432473c45e4",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 2.912,
+      "end_ms": 3.024,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "08cccf1b70c4",
+        "tool.args.name": "gateway.log",
+        "tool.result_bytes": 23031,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.112
+    },
+    {
+      "span_id": "0a8cf050d87c48f0",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 3.046,
+      "end_ms": 3.16,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "57eed84d98cd",
+        "tool.args.name": "scheduler.log",
+        "tool.result_bytes": 23578,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.114
+    },
+    {
+      "span_id": "b26910c8e50c47f5",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 3.183,
+      "end_ms": 3.3,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "22d7db69e49c",
+        "tool.args.name": "worker.log",
+        "tool.result_bytes": 22577,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.117
+    },
+    {
+      "span_id": "ee4aedfbf2cf4c0b",
+      "parent_id": "5cdafd83bee84668",
+      "name": "search_pattern",
+      "kind": "tool",
+      "start_ms": 3.339,
+      "end_ms": 4.433,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "search_pattern",
+        "tool.args_hash": "27343649645f",
+        "tool.args.pattern": "WARN",
+        "tool.result_count": 461
+      },
+      "duration_ms": 1.094
+    },
+    {
+      "span_id": "f6aabb5ae0174777",
+      "parent_id": "5cdafd83bee84668",
+      "name": "list_files",
+      "kind": "tool",
+      "start_ms": 4.471,
+      "end_ms": 4.517,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "list_files",
+        "tool.args_hash": "ad2e2423ce0d",
+        "tool.result_count": 6
+      },
+      "duration_ms": 0.046
+    },
+    {
+      "span_id": "b80d3e399a7048c4",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 4.54,
+      "end_ms": 4.631,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "32290f5f643d",
+        "tool.args.name": "api.log",
+        "tool.result_bytes": 21157,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.091
+    },
+    {
+      "span_id": "67513818a9294571",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 4.655,
+      "end_ms": 4.752,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "f9595057832b",
+        "tool.args.name": "auth.log",
+        "tool.result_bytes": 21690,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.097
+    },
+    {
+      "span_id": "eb22bea7bb12431e",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 4.778,
+      "end_ms": 4.868,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "ab34ffd5ecfe",
+        "tool.args.name": "billing.log",
+        "tool.result_bytes": 22858,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.09
+    },
+    {
+      "span_id": "a71a830464614138",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 4.89,
+      "end_ms": 5.008,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "08cccf1b70c4",
+        "tool.args.name": "gateway.log",
+        "tool.result_bytes": 23031,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.118
+    },
+    {
+      "span_id": "b7eefab4ee614271",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 5.029,
+      "end_ms": 5.14,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "57eed84d98cd",
+        "tool.args.name": "scheduler.log",
+        "tool.result_bytes": 23578,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.111
+    },
+    {
+      "span_id": "856acfb6c1c047a6",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 5.163,
+      "end_ms": 5.276,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "22d7db69e49c",
+        "tool.args.name": "worker.log",
+        "tool.result_bytes": 22577,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.113
+    },
+    {
+      "span_id": "eb5ddec45ac04c8c",
+      "parent_id": "5cdafd83bee84668",
+      "name": "search_pattern",
+      "kind": "tool",
+      "start_ms": 5.308,
+      "end_ms": 6.358,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "search_pattern",
+        "tool.args_hash": "90ec3dc01a27",
+        "tool.args.pattern": "timeout",
+        "tool.result_count": 110
+      },
+      "duration_ms": 1.05
+    },
+    {
+      "span_id": "0e29355e719f4325",
+      "parent_id": "5cdafd83bee84668",
+      "name": "list_files",
+      "kind": "tool",
+      "start_ms": 6.393,
+      "end_ms": 6.435,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "list_files",
+        "tool.args_hash": "ad2e2423ce0d",
+        "tool.result_count": 6
+      },
+      "duration_ms": 0.042
+    },
+    {
+      "span_id": "c38c1478a2c448b4",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 6.458,
+      "end_ms": 6.543,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "32290f5f643d",
+        "tool.args.name": "api.log",
+        "tool.result_bytes": 21157,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.085
+    },
+    {
+      "span_id": "ce91dd26b9f14e7e",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 6.568,
+      "end_ms": 6.663,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "f9595057832b",
+        "tool.args.name": "auth.log",
+        "tool.result_bytes": 21690,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.095
+    },
+    {
+      "span_id": "b53c829848384884",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 6.689,
+      "end_ms": 6.778,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "ab34ffd5ecfe",
+        "tool.args.name": "billing.log",
+        "tool.result_bytes": 22858,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.089
+    },
+    {
+      "span_id": "4e6df3e7a0bb43aa",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 6.8,
+      "end_ms": 6.903,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "08cccf1b70c4",
+        "tool.args.name": "gateway.log",
+        "tool.result_bytes": 23031,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.103
+    },
+    {
+      "span_id": "378635457c13491d",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 6.924,
+      "end_ms": 7.04,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "57eed84d98cd",
+        "tool.args.name": "scheduler.log",
+        "tool.result_bytes": 23578,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.116
+    },
+    {
+      "span_id": "da66eaa443c64628",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 7.062,
+      "end_ms": 7.141,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "22d7db69e49c",
+        "tool.args.name": "worker.log",
+        "tool.result_bytes": 22577,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.079
+    },
+    {
+      "span_id": "e275069915a945ec",
+      "parent_id": "5cdafd83bee84668",
+      "name": "search_pattern",
+      "kind": "tool",
+      "start_ms": 7.168,
+      "end_ms": 8.211,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "search_pattern",
+        "tool.args_hash": "479b7d4c2a18",
+        "tool.args.pattern": "connection refused",
+        "tool.result_count": 59
+      },
+      "duration_ms": 1.043
+    },
+    {
+      "span_id": "ff7900b687804baa",
+      "parent_id": "5cdafd83bee84668",
+      "name": "list_files",
+      "kind": "tool",
+      "start_ms": 8.246,
+      "end_ms": 8.3,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "list_files",
+        "tool.args_hash": "ad2e2423ce0d",
+        "tool.result_count": 6
+      },
+      "duration_ms": 0.054
+    },
+    {
+      "span_id": "1c968b2347154f2c",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 8.324,
+      "end_ms": 8.413,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "32290f5f643d",
+        "tool.args.name": "api.log",
+        "tool.result_bytes": 21157,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.089
+    },
+    {
+      "span_id": "054f85c7cd3d4306",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 8.437,
+      "end_ms": 8.529,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "f9595057832b",
+        "tool.args.name": "auth.log",
+        "tool.result_bytes": 21690,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.092
+    },
+    {
+      "span_id": "96b2c64ab12a4c71",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 8.553,
+      "end_ms": 8.646,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "ab34ffd5ecfe",
+        "tool.args.name": "billing.log",
+        "tool.result_bytes": 22858,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.093
+    },
+    {
+      "span_id": "9357c84680704bdc",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 8.668,
+      "end_ms": 8.777,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "08cccf1b70c4",
+        "tool.args.name": "gateway.log",
+        "tool.result_bytes": 23031,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.109
+    },
+    {
+      "span_id": "c9bed96466c64750",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 8.799,
+      "end_ms": 8.909,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "57eed84d98cd",
+        "tool.args.name": "scheduler.log",
+        "tool.result_bytes": 23578,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.11
+    },
+    {
+      "span_id": "d7258aba8dc942dc",
+      "parent_id": "5cdafd83bee84668",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 8.934,
+      "end_ms": 9.014,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "22d7db69e49c",
+        "tool.args.name": "worker.log",
+        "tool.result_bytes": 22577,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.08
+    },
+    {
+      "span_id": "64b7b1b94a8c4006",
+      "parent_id": "5cdafd83bee84668",
+      "name": "search_pattern",
+      "kind": "tool",
+      "start_ms": 9.041,
+      "end_ms": 10.063,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "search_pattern",
+        "tool.args_hash": "829676e4f96a",
+        "tool.args.pattern": "retry",
+        "tool.result_count": 234
+      },
+      "duration_ms": 1.022
+    },
+    {
+      "span_id": "71609620e6544b94",
+      "parent_id": "5cdafd83bee84668",
+      "name": "model.summarize",
+      "kind": "model",
+      "start_ms": 11.98,
+      "end_ms": 12.003,
+      "status": "ok",
+      "attributes": {
+        "gen_ai.system": "local-deterministic-planner",
+        "gen_ai.request.model": "local-planner-v1",
+        "gen_ai.operation.name": "chat",
+        "token_estimate": true,
+        "model.purpose": "summarize",
+        "gen_ai.usage.input_tokens": 168647,
+        "gen_ai.usage.output_tokens": 41,
+        "model.input_chars": 674588,
+        "model.output_chars": 167
+      },
+      "duration_ms": 0.023
+    }
+  ]
+}

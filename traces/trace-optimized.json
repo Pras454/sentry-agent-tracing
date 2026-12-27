@@ -1,0 +1,279 @@
+{
+  "trace_id": "50d043401173485fa78786de838cd8c8",
+  "trace_name": "log-audit-optimized",
+  "summary": {
+    "trace_id": "50d043401173485fa78786de838cd8c8",
+    "trace_name": "log-audit-optimized",
+    "total_spans": 15,
+    "tool_calls": 12,
+    "tool_calls_by_name": {
+      "list_files": 1,
+      "read_file": 6,
+      "search_pattern": 5
+    },
+    "duplicate_tool_calls": {},
+    "duplicate_tool_call_count": 0,
+    "model_calls": 2,
+    "est_input_tokens": 20400,
+    "est_output_tokens": 62,
+    "bytes_read": 134891,
+    "duration_ms": 8.945,
+    "errors": 0
+  },
+  "spans": [
+    {
+      "span_id": "62bcc36e89a34e5c",
+      "parent_id": null,
+      "name": "agent.log_audit",
+      "kind": "agent",
+      "start_ms": 0.017,
+      "end_ms": 8.945,
+      "status": "ok",
+      "attributes": {
+        "agent.name": "log-audit-agent",
+        "agent.mode": "optimized",
+        "agent.task": "Audit the service logs: count error/warning signatures per pattern."
+      },
+      "duration_ms": 8.928
+    },
+    {
+      "span_id": "cfb25028bf55408d",
+      "parent_id": "62bcc36e89a34e5c",
+      "name": "model.plan",
+      "kind": "model",
+      "start_ms": 0.047,
+      "end_ms": 0.055,
+      "status": "ok",
+      "attributes": {
+        "gen_ai.system": "local-deterministic-planner",
+        "gen_ai.request.model": "local-planner-v1",
+        "gen_ai.operation.name": "chat",
+        "token_estimate": true,
+        "model.purpose": "plan",
+        "gen_ai.usage.input_tokens": 38,
+        "gen_ai.usage.output_tokens": 21,
+        "model.input_chars": 152,
+        "model.output_chars": 86
+      },
+      "duration_ms": 0.008
+    },
+    {
+      "span_id": "246df27f75b84f14",
+      "parent_id": "62bcc36e89a34e5c",
+      "name": "list_files",
+      "kind": "tool",
+      "start_ms": 0.107,
+      "end_ms": 0.174,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "list_files",
+        "tool.args_hash": "ad2e2423ce0d",
+        "tool.result_count": 6
+      },
+      "duration_ms": 0.067
+    },
+    {
+      "span_id": "a213748ab5d948e8",
+      "parent_id": "62bcc36e89a34e5c",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 0.197,
+      "end_ms": 0.304,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "32290f5f643d",
+        "tool.args.name": "api.log",
+        "tool.result_bytes": 21157,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.107
+    },
+    {
+      "span_id": "9d15fc4a64c84240",
+      "parent_id": "62bcc36e89a34e5c",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 0.329,
+      "end_ms": 0.394,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "f9595057832b",
+        "tool.args.name": "auth.log",
+        "tool.result_bytes": 21690,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.065
+    },
+    {
+      "span_id": "8ea692a276b949f8",
+      "parent_id": "62bcc36e89a34e5c",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 0.412,
+      "end_ms": 0.469,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "ab34ffd5ecfe",
+        "tool.args.name": "billing.log",
+        "tool.result_bytes": 22858,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.057
+    },
+    {
+      "span_id": "8bda8545a1034d9e",
+      "parent_id": "62bcc36e89a34e5c",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 0.484,
+      "end_ms": 0.539,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "08cccf1b70c4",
+        "tool.args.name": "gateway.log",
+        "tool.result_bytes": 23031,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.055
+    },
+    {
+      "span_id": "71f730302cf9461f",
+      "parent_id": "62bcc36e89a34e5c",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 0.553,
+      "end_ms": 0.624,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "57eed84d98cd",
+        "tool.args.name": "scheduler.log",
+        "tool.result_bytes": 23578,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.071
+    },
+    {
+      "span_id": "e19abde474144a83",
+      "parent_id": "62bcc36e89a34e5c",
+      "name": "read_file",
+      "kind": "tool",
+      "start_ms": 0.64,
+      "end_ms": 0.71,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "read_file",
+        "tool.args_hash": "22d7db69e49c",
+        "tool.args.name": "worker.log",
+        "tool.result_bytes": 22577,
+        "tool.result_lines": 400
+      },
+      "duration_ms": 0.07
+    },
+    {
+      "span_id": "8fce119dc5374722",
+      "parent_id": "62bcc36e89a34e5c",
+      "name": "search_pattern",
+      "kind": "tool",
+      "start_ms": 0.735,
+      "end_ms": 1.312,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "search_pattern",
+        "tool.args_hash": "b98bef33d4f3",
+        "tool.args.pattern": "ERROR",
+        "tool.result_count": 235
+      },
+      "duration_ms": 0.577
+    },
+    {
+      "span_id": "2bed9bcb2a8a40f3",
+      "parent_id": "62bcc36e89a34e5c",
+      "name": "search_pattern",
+      "kind": "tool",
+      "start_ms": 1.333,
+      "end_ms": 2.016,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "search_pattern",
+        "tool.args_hash": "27343649645f",
+        "tool.args.pattern": "WARN",
+        "tool.result_count": 461
+      },
+      "duration_ms": 0.683
+    },
+    {
+      "span_id": "01faec24182141c7",
+      "parent_id": "62bcc36e89a34e5c",
+      "name": "search_pattern",
+      "kind": "tool",
+      "start_ms": 2.041,
+      "end_ms": 2.603,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "search_pattern",
+        "tool.args_hash": "90ec3dc01a27",
+        "tool.args.pattern": "timeout",
+        "tool.result_count": 110
+      },
+      "duration_ms": 0.562
+    },
+    {
+      "span_id": "a31dba2e9c6142f7",
+      "parent_id": "62bcc36e89a34e5c",
+      "name": "search_pattern",
+      "kind": "tool",
+      "start_ms": 2.631,
+      "end_ms": 8.204,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "search_pattern",
+        "tool.args_hash": "479b7d4c2a18",
+        "tool.args.pattern": "connection refused",
+        "tool.result_count": 59
+      },
+      "duration_ms": 5.573
+    },
+    {
+      "span_id": "404a853dc8e34dd8",
+      "parent_id": "62bcc36e89a34e5c",
+      "name": "search_pattern",
+      "kind": "tool",
+      "start_ms": 8.248,
+      "end_ms": 8.839,
+      "status": "ok",
+      "attributes": {
+        "tool.name": "search_pattern",
+        "tool.args_hash": "829676e4f96a",
+        "tool.args.pattern": "retry",
+        "tool.result_count": 234
+      },
+      "duration_ms": 0.591
+    },
+    {
+      "span_id": "b96fcf5342364b0a",
+      "parent_id": "62bcc36e89a34e5c",
+      "name": "model.summarize",
+      "kind": "model",
+      "start_ms": 8.928,
+      "end_ms": 8.941,
+      "status": "ok",
+      "attributes": {
+        "gen_ai.system": "local-deterministic-planner",
+        "gen_ai.request.model": "local-planner-v1",
+        "gen_ai.operation.name": "chat",
+        "token_estimate": true,
+        "model.purpose": "summarize",
+        "gen_ai.usage.input_tokens": 20362,
+        "gen_ai.usage.output_tokens": 41,
+        "model.input_chars": 81448,
+        "model.output_chars": 167
+      },
+      "duration_ms": 0.013
+    }
+  ]
+}

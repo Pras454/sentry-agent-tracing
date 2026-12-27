@@ -1,0 +1,400 @@
+2026-12-14T00:00:00Z INFO scheduler health check ok
+2026-12-14T00:01:00Z INFO scheduler connection pool size 4924
+2026-12-14T00:02:00Z INFO scheduler cache hit ratio 8002%
+2026-12-14T00:03:00Z INFO scheduler job 6024 done
+2026-12-14T00:04:00Z WARN scheduler retry attempt 724 for upstream
+2026-12-14T00:05:00Z INFO scheduler request completed in 5575ms
+2026-12-14T00:06:00Z INFO scheduler job 3805 done
+2026-12-14T00:07:00Z INFO scheduler request completed in 7759ms
+2026-12-14T00:08:00Z INFO scheduler connection pool size 6445
+2026-12-14T00:09:00Z ERROR scheduler timeout after 4356ms calling upstream
+2026-12-14T00:10:00Z WARN scheduler retry budget nearly exhausted
+2026-12-14T00:11:00Z INFO scheduler health check ok
+2026-12-14T00:12:00Z INFO scheduler connection pool size 4639
+2026-12-14T00:13:00Z INFO scheduler request completed in 6096ms
+2026-12-14T00:14:00Z INFO scheduler job 5903 done
+2026-12-14T00:15:00Z WARN scheduler slow query 7619ms
+2026-12-14T00:16:00Z INFO scheduler cache hit ratio 564%
+2026-12-14T00:17:00Z INFO scheduler health check ok
+2026-12-14T00:18:00Z INFO scheduler cache hit ratio 7186%
+2026-12-14T00:19:00Z INFO scheduler health check ok
+2026-12-14T00:20:00Z WARN scheduler retry budget nearly exhausted
+2026-12-14T00:21:00Z INFO scheduler job 6152 done
+2026-12-14T00:22:00Z INFO scheduler job 7857 done
+2026-12-14T00:23:00Z INFO scheduler connection pool size 535
+2026-12-14T00:24:00Z INFO scheduler connection pool size 4078
+2026-12-14T00:25:00Z INFO scheduler health check ok
+2026-12-14T00:26:00Z INFO scheduler connection pool size 3362
+2026-12-14T00:27:00Z INFO scheduler cache hit ratio 6376%
+2026-12-14T00:28:00Z INFO scheduler job 770 done
+2026-12-14T00:29:00Z INFO scheduler connection pool size 7108
+2026-12-14T00:30:00Z ERROR scheduler timeout after 5178ms calling upstream
+2026-12-14T00:31:00Z INFO scheduler request completed in 1569ms
+2026-12-14T00:32:00Z WARN scheduler slow query 7304ms
+2026-12-14T00:33:00Z INFO scheduler cache hit ratio 7729%
+2026-12-14T00:34:00Z INFO scheduler connection pool size 5374
+2026-12-14T00:35:00Z ERROR scheduler unhandled exception in handler
+2026-12-14T00:36:00Z ERROR scheduler timeout waiting for lock
+2026-12-14T00:37:00Z ERROR scheduler connection refused by db
+2026-12-14T00:38:00Z WARN scheduler slow query 3064ms
+2026-12-14T00:39:00Z INFO scheduler job 4389 done
+2026-12-14T00:40:00Z ERROR scheduler timeout after 669ms calling upstream
+2026-12-14T00:41:00Z WARN scheduler retry budget nearly exhausted
+2026-12-14T00:42:00Z INFO scheduler cache hit ratio 1378%
+2026-12-14T00:43:00Z INFO scheduler health check ok
+2026-12-14T00:44:00Z INFO scheduler health check ok
+2026-12-14T00:45:00Z INFO scheduler connection pool size 8539
+2026-12-14T00:46:00Z WARN scheduler retry attempt 3565 for upstream
+2026-12-14T00:47:00Z INFO scheduler health check ok
+2026-12-14T00:48:00Z INFO scheduler connection pool size 111
+2026-12-14T00:49:00Z INFO scheduler request completed in 6243ms
+2026-12-14T00:50:00Z INFO scheduler job 7932 done
+2026-12-14T00:51:00Z INFO scheduler connection pool size 5162
+2026-12-14T00:52:00Z INFO scheduler job 1727 done
+2026-12-14T00:53:00Z INFO scheduler request completed in 1471ms
+2026-12-14T00:54:00Z WARN scheduler retry attempt 6889 for upstream
+2026-12-14T00:55:00Z INFO scheduler connection pool size 2532
+2026-12-14T00:56:00Z INFO scheduler job 7119 done
+2026-12-14T00:57:00Z INFO scheduler cache hit ratio 6430%
+2026-12-14T00:58:00Z INFO scheduler job 7613 done
+2026-12-14T00:59:00Z WARN scheduler retry budget nearly exhausted
+2026-12-14T01:00:00Z ERROR scheduler unhandled exception in handler
+2026-12-14T01:01:00Z WARN scheduler slow query 1220ms
+2026-12-14T01:02:00Z INFO scheduler health check ok
+2026-12-14T01:03:00Z INFO scheduler health check ok
+2026-12-14T01:04:00Z INFO scheduler connection pool size 2595
+2026-12-14T01:05:00Z INFO scheduler request completed in 8529ms
+2026-12-14T01:06:00Z INFO scheduler cache hit ratio 6136%
+2026-12-14T01:07:00Z WARN scheduler deprecated endpoint called
+2026-12-14T01:08:00Z INFO scheduler request completed in 4991ms
+2026-12-14T01:09:00Z INFO scheduler health check ok
+2026-12-14T01:10:00Z WARN scheduler retry attempt 3064 for upstream
+2026-12-14T01:11:00Z INFO scheduler connection pool size 3954
+2026-12-14T01:12:00Z INFO scheduler request completed in 151ms
+2026-12-14T01:13:00Z INFO scheduler cache hit ratio 4683%
+2026-12-14T01:14:00Z INFO scheduler health check ok
+2026-12-14T01:15:00Z INFO scheduler health check ok
+2026-12-14T01:16:00Z INFO scheduler request completed in 2376ms
+2026-12-14T01:17:00Z INFO scheduler request completed in 7050ms
+2026-12-14T01:18:00Z INFO scheduler connection pool size 413
+2026-12-14T01:19:00Z INFO scheduler health check ok
+2026-12-14T01:20:00Z WARN scheduler retry attempt 8622 for upstream
+2026-12-14T01:21:00Z INFO scheduler job 7154 done
+2026-12-14T01:22:00Z WARN scheduler deprecated endpoint called
+2026-12-14T01:23:00Z ERROR scheduler timeout waiting for lock
+2026-12-14T01:24:00Z INFO scheduler cache hit ratio 4753%
+2026-12-14T01:25:00Z WARN scheduler retry budget nearly exhausted
+2026-12-14T01:26:00Z INFO scheduler request completed in 7896ms
+2026-12-14T01:27:00Z INFO scheduler health check ok
+2026-12-14T01:28:00Z INFO scheduler job 8786 done
+2026-12-14T01:29:00Z INFO scheduler health check ok
+2026-12-14T01:30:00Z INFO scheduler connection pool size 3396
+2026-12-14T01:31:00Z INFO scheduler connection pool size 5208
+2026-12-14T01:32:00Z INFO scheduler job 5154 done
+2026-12-14T01:33:00Z WARN scheduler retry budget nearly exhausted
+2026-12-14T01:34:00Z INFO scheduler job 1280 done
+2026-12-14T01:35:00Z INFO scheduler cache hit ratio 6019%
+2026-12-14T01:36:00Z INFO scheduler job 3507 done
+2026-12-14T01:37:00Z INFO scheduler cache hit ratio 1113%
+2026-12-14T01:38:00Z INFO scheduler health check ok
+2026-12-14T01:39:00Z INFO scheduler health check ok
+2026-12-14T01:40:00Z WARN scheduler slow query 5736ms
+2026-12-14T01:41:00Z INFO scheduler request completed in 5441ms
+2026-12-14T01:42:00Z INFO scheduler request completed in 2908ms
+2026-12-14T01:43:00Z INFO scheduler cache hit ratio 166%
+2026-12-14T01:44:00Z INFO scheduler job 5005 done
+2026-12-14T01:45:00Z WARN scheduler retry attempt 3072 for upstream
+2026-12-14T01:46:00Z INFO scheduler cache hit ratio 4258%
+2026-12-14T01:47:00Z INFO scheduler health check ok
+2026-12-14T01:48:00Z INFO scheduler job 2768 done
+2026-12-14T01:49:00Z INFO scheduler cache hit ratio 7503%
+2026-12-14T01:50:00Z WARN scheduler slow query 6006ms
+2026-12-14T01:51:00Z INFO scheduler cache hit ratio 1978%
+2026-12-14T01:52:00Z INFO scheduler connection pool size 6563
+2026-12-14T01:53:00Z INFO scheduler connection pool size 4942
+2026-12-14T01:54:00Z WARN scheduler retry attempt 5736 for upstream
+2026-12-14T01:55:00Z INFO scheduler job 7967 done
+2026-12-14T01:56:00Z INFO scheduler connection pool size 6379
+2026-12-14T01:57:00Z INFO scheduler request completed in 6870ms
+2026-12-14T01:58:00Z INFO scheduler cache hit ratio 3732%
+2026-12-14T01:59:00Z INFO scheduler health check ok
+2026-12-14T02:00:00Z WARN scheduler deprecated endpoint called
+2026-12-14T02:01:00Z INFO scheduler job 6623 done
+2026-12-14T02:02:00Z INFO scheduler request completed in 6486ms
+2026-12-14T02:03:00Z INFO scheduler request completed in 728ms
+2026-12-14T02:04:00Z INFO scheduler cache hit ratio 2052%
+2026-12-14T02:05:00Z INFO scheduler job 269 done
+2026-12-14T02:06:00Z INFO scheduler request completed in 6575ms
+2026-12-14T02:07:00Z INFO scheduler job 8841 done
+2026-12-14T02:08:00Z ERROR scheduler timeout after 5425ms calling upstream
+2026-12-14T02:09:00Z INFO scheduler job 323 done
+2026-12-14T02:10:00Z INFO scheduler request completed in 8336ms
+2026-12-14T02:11:00Z INFO scheduler cache hit ratio 7264%
+2026-12-14T02:12:00Z INFO scheduler connection pool size 6423
+2026-12-14T02:13:00Z INFO scheduler health check ok
+2026-12-14T02:14:00Z WARN scheduler retry attempt 6383 for upstream
+2026-12-14T02:15:00Z ERROR scheduler timeout after 4585ms calling upstream
+2026-12-14T02:16:00Z INFO scheduler health check ok
+2026-12-14T02:17:00Z ERROR scheduler connection refused by db
+2026-12-14T02:18:00Z INFO scheduler job 658 done
+2026-12-14T02:19:00Z INFO scheduler request completed in 7803ms
+2026-12-14T02:20:00Z INFO scheduler job 1955 done
+2026-12-14T02:21:00Z ERROR scheduler timeout waiting for lock
+2026-12-14T02:22:00Z INFO scheduler connection pool size 8237
+2026-12-14T02:23:00Z INFO scheduler job 7747 done
+2026-12-14T02:24:00Z ERROR scheduler timeout waiting for lock
+2026-12-14T02:25:00Z INFO scheduler connection pool size 6252
+2026-12-14T02:26:00Z INFO scheduler health check ok
+2026-12-14T02:27:00Z WARN scheduler retry attempt 7575 for upstream
+2026-12-14T02:28:00Z INFO scheduler health check ok
+2026-12-14T02:29:00Z INFO scheduler job 5316 done
+2026-12-14T02:30:00Z INFO scheduler cache hit ratio 1582%
+2026-12-14T02:31:00Z INFO scheduler job 3214 done
+2026-12-14T02:32:00Z INFO scheduler connection pool size 5746
+2026-12-14T02:33:00Z WARN scheduler deprecated endpoint called
+2026-12-14T02:34:00Z WARN scheduler deprecated endpoint called
+2026-12-14T02:35:00Z INFO scheduler request completed in 5070ms
+2026-12-14T02:36:00Z WARN scheduler retry attempt 3393 for upstream
+2026-12-14T02:37:00Z INFO scheduler connection pool size 1236
+2026-12-14T02:38:00Z INFO scheduler request completed in 7787ms
+2026-12-14T02:39:00Z INFO scheduler connection pool size 2240
+2026-12-14T02:40:00Z INFO scheduler health check ok
+2026-12-14T02:41:00Z INFO scheduler job 2127 done
+2026-12-14T02:42:00Z WARN scheduler deprecated endpoint called
+2026-12-14T02:43:00Z WARN scheduler deprecated endpoint called
+2026-12-14T02:44:00Z INFO scheduler cache hit ratio 5625%
+2026-12-14T02:45:00Z WARN scheduler slow query 6759ms
+2026-12-14T02:46:00Z ERROR scheduler timeout after 8211ms calling upstream
+2026-12-14T02:47:00Z INFO scheduler health check ok
+2026-12-14T02:48:00Z WARN scheduler retry attempt 413 for upstream
+2026-12-14T02:49:00Z WARN scheduler slow query 3256ms
+2026-12-14T02:50:00Z INFO scheduler job 2094 done
+2026-12-14T02:51:00Z INFO scheduler health check ok
+2026-12-14T02:52:00Z WARN scheduler slow query 2628ms
+2026-12-14T02:53:00Z ERROR scheduler unhandled exception in handler
+2026-12-14T02:54:00Z INFO scheduler cache hit ratio 2994%
+2026-12-14T02:55:00Z ERROR scheduler unhandled exception in handler
+2026-12-14T02:56:00Z INFO scheduler request completed in 2701ms
+2026-12-14T02:57:00Z WARN scheduler retry attempt 4449 for upstream
+2026-12-14T02:58:00Z INFO scheduler cache hit ratio 1712%
+2026-12-14T02:59:00Z INFO scheduler health check ok
+2026-12-14T03:00:00Z INFO scheduler health check ok
+2026-12-14T03:01:00Z INFO scheduler cache hit ratio 7825%
+2026-12-14T03:02:00Z WARN scheduler retry budget nearly exhausted
+2026-12-14T03:03:00Z INFO scheduler job 2030 done
+2026-12-14T03:04:00Z ERROR scheduler unhandled exception in handler
+2026-12-14T03:05:00Z ERROR scheduler connection refused by db
+2026-12-14T03:06:00Z WARN scheduler deprecated endpoint called
+2026-12-14T03:07:00Z WARN scheduler retry budget nearly exhausted
+2026-12-14T03:08:00Z INFO scheduler connection pool size 4798
+2026-12-14T03:09:00Z WARN scheduler retry attempt 4844 for upstream
+2026-12-14T03:10:00Z WARN scheduler retry budget nearly exhausted
+2026-12-14T03:11:00Z INFO scheduler job 364 done
+2026-12-14T03:12:00Z ERROR scheduler unhandled exception in handler
+2026-12-14T03:13:00Z INFO scheduler request completed in 4831ms
+2026-12-14T03:14:00Z INFO scheduler job 736 done
+2026-12-14T03:15:00Z INFO scheduler connection pool size 168
+2026-12-14T03:16:00Z INFO scheduler cache hit ratio 8933%
+2026-12-14T03:17:00Z INFO scheduler job 7183 done
+2026-12-14T03:18:00Z WARN scheduler retry budget nearly exhausted
+2026-12-14T03:19:00Z INFO scheduler job 2417 done
+2026-12-14T03:20:00Z ERROR scheduler connection refused by db
+2026-12-14T03:21:00Z WARN scheduler slow query 8194ms
+2026-12-14T03:22:00Z INFO scheduler job 5274 done
+2026-12-14T03:23:00Z INFO scheduler health check ok
+2026-12-14T03:24:00Z WARN scheduler deprecated endpoint called
+2026-12-14T03:25:00Z INFO scheduler job 5858 done
+2026-12-14T03:26:00Z INFO scheduler cache hit ratio 7610%
+2026-12-14T03:27:00Z WARN scheduler retry attempt 5236 for upstream
+2026-12-14T03:28:00Z INFO scheduler cache hit ratio 2222%
+2026-12-14T03:29:00Z INFO scheduler connection pool size 2351
+2026-12-14T03:30:00Z INFO scheduler request completed in 2200ms
+2026-12-14T03:31:00Z INFO scheduler cache hit ratio 4562%
+2026-12-14T03:32:00Z INFO scheduler job 2005 done
+2026-12-14T03:33:00Z INFO scheduler connection pool size 2877
+2026-12-14T03:34:00Z INFO scheduler request completed in 3912ms
+2026-12-14T03:35:00Z INFO scheduler health check ok
+2026-12-14T03:36:00Z INFO scheduler health check ok
+2026-12-14T03:37:00Z INFO scheduler job 1676 done
+2026-12-14T03:38:00Z INFO scheduler health check ok
+2026-12-14T03:39:00Z INFO scheduler connection pool size 7718
+2026-12-14T03:40:00Z INFO scheduler connection pool size 2347
+2026-12-14T03:41:00Z WARN scheduler deprecated endpoint called
+2026-12-14T03:42:00Z INFO scheduler request completed in 1603ms
+2026-12-14T03:43:00Z INFO scheduler connection pool size 3489
+2026-12-14T03:44:00Z INFO scheduler cache hit ratio 7872%
+2026-12-14T03:45:00Z WARN scheduler retry attempt 6407 for upstream
+2026-12-14T03:46:00Z WARN scheduler deprecated endpoint called
+2026-12-14T03:47:00Z INFO scheduler connection pool size 5963
+2026-12-14T03:48:00Z INFO scheduler cache hit ratio 5587%
+2026-12-14T03:49:00Z ERROR scheduler timeout after 8113ms calling upstream
+2026-12-14T03:50:00Z WARN scheduler retry budget nearly exhausted
+2026-12-14T03:51:00Z INFO scheduler health check ok
+2026-12-14T03:52:00Z INFO scheduler request completed in 4331ms
+2026-12-14T03:53:00Z INFO scheduler health check ok
+2026-12-14T03:54:00Z WARN scheduler deprecated endpoint called
+2026-12-14T03:55:00Z INFO scheduler cache hit ratio 3262%
+2026-12-14T03:56:00Z INFO scheduler health check ok
+2026-12-14T03:57:00Z INFO scheduler cache hit ratio 6949%
+2026-12-14T03:58:00Z INFO scheduler job 1346 done
+2026-12-14T03:59:00Z WARN scheduler retry attempt 5301 for upstream
+2026-12-14T04:00:00Z INFO scheduler connection pool size 153
+2026-12-14T04:01:00Z INFO scheduler request completed in 7893ms
+2026-12-14T04:02:00Z WARN scheduler deprecated endpoint called
+2026-12-14T04:03:00Z INFO scheduler request completed in 2788ms
+2026-12-14T04:04:00Z ERROR scheduler connection refused by db
+2026-12-14T04:05:00Z WARN scheduler deprecated endpoint called
+2026-12-14T04:06:00Z INFO scheduler connection pool size 788
+2026-12-14T04:07:00Z WARN scheduler deprecated endpoint called
+2026-12-14T04:08:00Z WARN scheduler retry budget nearly exhausted
+2026-12-14T04:09:00Z INFO scheduler connection pool size 5367
+2026-12-14T04:10:00Z ERROR scheduler unhandled exception in handler
+2026-12-14T04:11:00Z INFO scheduler health check ok
+2026-12-14T04:12:00Z WARN scheduler retry attempt 989 for upstream
+2026-12-14T04:13:00Z INFO scheduler health check ok
+2026-12-14T04:14:00Z INFO scheduler health check ok
+2026-12-14T04:15:00Z INFO scheduler request completed in 1906ms
+2026-12-14T04:16:00Z INFO scheduler connection pool size 7527
+2026-12-14T04:17:00Z INFO scheduler cache hit ratio 405%
+2026-12-14T04:18:00Z INFO scheduler health check ok
+2026-12-14T04:19:00Z ERROR scheduler connection refused by db
+2026-12-14T04:20:00Z INFO scheduler cache hit ratio 7026%
+2026-12-14T04:21:00Z INFO scheduler job 991 done
+2026-12-14T04:22:00Z INFO scheduler health check ok
+2026-12-14T04:23:00Z WARN scheduler deprecated endpoint called
+2026-12-14T04:24:00Z INFO scheduler request completed in 8420ms
+2026-12-14T04:25:00Z INFO scheduler request completed in 3264ms
+2026-12-14T04:26:00Z ERROR scheduler timeout after 252ms calling upstream
+2026-12-14T04:27:00Z INFO scheduler health check ok
+2026-12-14T04:28:00Z INFO scheduler cache hit ratio 6088%
+2026-12-14T04:29:00Z INFO scheduler cache hit ratio 7593%
+2026-12-14T04:30:00Z WARN scheduler retry budget nearly exhausted
+2026-12-14T04:31:00Z INFO scheduler cache hit ratio 6922%
+2026-12-14T04:32:00Z WARN scheduler retry attempt 3288 for upstream
+2026-12-14T04:33:00Z INFO scheduler job 2946 done
+2026-12-14T04:34:00Z INFO scheduler job 3463 done
+2026-12-14T04:35:00Z INFO scheduler health check ok
+2026-12-14T04:36:00Z INFO scheduler health check ok
+2026-12-14T04:37:00Z INFO scheduler job 4910 done
+2026-12-14T04:38:00Z INFO scheduler request completed in 8340ms
+2026-12-14T04:39:00Z INFO scheduler connection pool size 932
+2026-12-14T04:40:00Z WARN scheduler retry attempt 2300 for upstream
+2026-12-14T04:41:00Z INFO scheduler request completed in 2578ms
+2026-12-14T04:42:00Z INFO scheduler connection pool size 6001
+2026-12-14T04:43:00Z INFO scheduler job 2412 done
+2026-12-14T04:44:00Z WARN scheduler deprecated endpoint called
+2026-12-14T04:45:00Z INFO scheduler connection pool size 5036
+2026-12-14T04:46:00Z INFO scheduler request completed in 995ms
+2026-12-14T04:47:00Z INFO scheduler request completed in 4351ms
+2026-12-14T04:48:00Z INFO scheduler job 1264 done
+2026-12-14T04:49:00Z INFO scheduler job 4957 done
+2026-12-14T04:50:00Z INFO scheduler cache hit ratio 3842%
+2026-12-14T04:51:00Z INFO scheduler cache hit ratio 8926%
+2026-12-14T04:52:00Z WARN scheduler slow query 1047ms
+2026-12-14T04:53:00Z INFO scheduler request completed in 2265ms
+2026-12-14T04:54:00Z WARN scheduler retry attempt 8582 for upstream
+2026-12-14T04:55:00Z INFO scheduler job 7365 done
+2026-12-14T04:56:00Z INFO scheduler health check ok
+2026-12-14T04:57:00Z INFO scheduler job 1858 done
+2026-12-14T04:58:00Z ERROR scheduler connection refused by db
+2026-12-14T04:59:00Z WARN scheduler slow query 1570ms
+2026-12-14T05:00:00Z WARN scheduler retry attempt 1282 for upstream
+2026-12-14T05:01:00Z INFO scheduler health check ok
+2026-12-14T05:02:00Z INFO scheduler connection pool size 2012
+2026-12-14T05:03:00Z INFO scheduler cache hit ratio 1180%
+2026-12-14T05:04:00Z INFO scheduler request completed in 2272ms
+2026-12-14T05:05:00Z INFO scheduler connection pool size 2613
+2026-12-14T05:06:00Z INFO scheduler cache hit ratio 3444%
+2026-12-14T05:07:00Z INFO scheduler connection pool size 8282
+2026-12-14T05:08:00Z INFO scheduler connection pool size 7265
+2026-12-14T05:09:00Z INFO scheduler health check ok
+2026-12-14T05:10:00Z INFO scheduler health check ok
+2026-12-14T05:11:00Z INFO scheduler health check ok
+2026-12-14T05:12:00Z ERROR scheduler connection refused by db
+2026-12-14T05:13:00Z ERROR scheduler timeout waiting for lock
+2026-12-14T05:14:00Z INFO scheduler connection pool size 6111
+2026-12-14T05:15:00Z INFO scheduler connection pool size 5361
+2026-12-14T05:16:00Z INFO scheduler health check ok
+2026-12-14T05:17:00Z WARN scheduler deprecated endpoint called
+2026-12-14T05:18:00Z INFO scheduler request completed in 4369ms
+2026-12-14T05:19:00Z ERROR scheduler connection refused by db
+2026-12-14T05:20:00Z INFO scheduler job 1577 done
+2026-12-14T05:21:00Z INFO scheduler cache hit ratio 8970%
+2026-12-14T05:22:00Z INFO scheduler cache hit ratio 620%
+2026-12-14T05:23:00Z INFO scheduler health check ok
+2026-12-14T05:24:00Z INFO scheduler cache hit ratio 7374%
+2026-12-14T05:25:00Z INFO scheduler job 3228 done
+2026-12-14T05:26:00Z INFO scheduler health check ok
+2026-12-14T05:27:00Z INFO scheduler job 2424 done
+2026-12-14T05:28:00Z INFO scheduler connection pool size 1445
+2026-12-14T05:29:00Z INFO scheduler cache hit ratio 7382%
+2026-12-14T05:30:00Z WARN scheduler retry budget nearly exhausted
+2026-12-14T05:31:00Z INFO scheduler request completed in 8873ms
+2026-12-14T05:32:00Z INFO scheduler connection pool size 7972
+2026-12-14T05:33:00Z INFO scheduler job 6627 done
+2026-12-14T05:34:00Z INFO scheduler request completed in 7828ms
+2026-12-14T05:35:00Z INFO scheduler request completed in 3157ms
+2026-12-14T05:36:00Z WARN scheduler retry attempt 6591 for upstream
+2026-12-14T05:37:00Z INFO scheduler health check ok
+2026-12-14T05:38:00Z INFO scheduler connection pool size 4427
+2026-12-14T05:39:00Z INFO scheduler health check ok
+2026-12-14T05:40:00Z INFO scheduler health check ok
+2026-12-14T05:41:00Z INFO scheduler request completed in 3832ms
+2026-12-14T05:42:00Z WARN scheduler retry budget nearly exhausted
+2026-12-14T05:43:00Z INFO scheduler connection pool size 2642
+2026-12-14T05:44:00Z INFO scheduler health check ok
+2026-12-14T05:45:00Z INFO scheduler cache hit ratio 1296%
+2026-12-14T05:46:00Z INFO scheduler job 2815 done
+2026-12-14T05:47:00Z INFO scheduler connection pool size 6229
+2026-12-14T05:48:00Z INFO scheduler connection pool size 8699
+2026-12-14T05:49:00Z INFO scheduler request completed in 6127ms
+2026-12-14T05:50:00Z WARN scheduler retry budget nearly exhausted
+2026-12-14T05:51:00Z INFO scheduler connection pool size 3130
+2026-12-14T05:52:00Z INFO scheduler cache hit ratio 3322%
+2026-12-14T05:53:00Z INFO scheduler connection pool size 8400
+2026-12-14T05:54:00Z INFO scheduler cache hit ratio 6639%
+2026-12-14T05:55:00Z ERROR scheduler timeout waiting for lock
+2026-12-14T05:56:00Z INFO scheduler request completed in 1102ms
+2026-12-14T05:57:00Z INFO scheduler health check ok
+2026-12-14T05:58:00Z INFO scheduler request completed in 2713ms
+2026-12-14T05:59:00Z WARN scheduler deprecated endpoint called
+2026-12-14T06:00:00Z INFO scheduler connection pool size 3228
+2026-12-14T06:01:00Z INFO scheduler health check ok
+2026-12-14T06:02:00Z INFO scheduler cache hit ratio 651%
+2026-12-14T06:03:00Z INFO scheduler health check ok
+2026-12-14T06:04:00Z ERROR scheduler timeout after 779ms calling upstream
+2026-12-14T06:05:00Z INFO scheduler health check ok
+2026-12-14T06:06:00Z INFO scheduler cache hit ratio 1419%
+2026-12-14T06:07:00Z ERROR scheduler timeout waiting for lock
+2026-12-14T06:08:00Z INFO scheduler cache hit ratio 8795%
+2026-12-14T06:09:00Z INFO scheduler job 1626 done
+2026-12-14T06:10:00Z WARN scheduler retry attempt 4874 for upstream
+2026-12-14T06:11:00Z INFO scheduler job 1548 done
+2026-12-14T06:12:00Z WARN scheduler retry attempt 822 for upstream
+2026-12-14T06:13:00Z INFO scheduler health check ok
+2026-12-14T06:14:00Z INFO scheduler cache hit ratio 7291%
+2026-12-14T06:15:00Z INFO scheduler cache hit ratio 4640%
+2026-12-14T06:16:00Z INFO scheduler health check ok
+2026-12-14T06:17:00Z INFO scheduler health check ok
+2026-12-14T06:18:00Z INFO scheduler request completed in 493ms
+2026-12-14T06:19:00Z ERROR scheduler unhandled exception in handler
+2026-12-14T06:20:00Z INFO scheduler cache hit ratio 6215%
+2026-12-14T06:21:00Z INFO scheduler request completed in 4393ms
+2026-12-14T06:22:00Z INFO scheduler request completed in 5098ms
+2026-12-14T06:23:00Z INFO scheduler health check ok
+2026-12-14T06:24:00Z INFO scheduler health check ok
+2026-12-14T06:25:00Z INFO scheduler request completed in 7402ms
+2026-12-14T06:26:00Z INFO scheduler cache hit ratio 8987%
+2026-12-14T06:27:00Z INFO scheduler job 6858 done
+2026-12-14T06:28:00Z WARN scheduler retry budget nearly exhausted
+2026-12-14T06:29:00Z INFO scheduler request completed in 7863ms
+2026-12-14T06:30:00Z INFO scheduler connection pool size 444
+2026-12-14T06:31:00Z INFO scheduler health check ok
+2026-12-14T06:32:00Z INFO scheduler request completed in 5579ms
+2026-12-14T06:33:00Z INFO scheduler health check ok
+2026-12-14T06:34:00Z WARN scheduler deprecated endpoint called
+2026-12-14T06:35:00Z INFO scheduler connection pool size 4671
+2026-12-14T06:36:00Z INFO scheduler health check ok
+2026-12-14T06:37:00Z INFO scheduler health check ok
+2026-12-14T06:38:00Z INFO scheduler connection pool size 6722
+2026-12-14T06:39:00Z INFO scheduler cache hit ratio 1676%

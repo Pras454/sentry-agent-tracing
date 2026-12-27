@@ -1,0 +1,400 @@
+2026-12-14T00:00:00Z INFO auth job 3630 done
+2026-12-14T00:01:00Z WARN auth deprecated endpoint called
+2026-12-14T00:02:00Z INFO auth request completed in 5489ms
+2026-12-14T00:03:00Z INFO auth connection pool size 7396
+2026-12-14T00:04:00Z INFO auth job 5550 done
+2026-12-14T00:05:00Z INFO auth connection pool size 542
+2026-12-14T00:06:00Z INFO auth connection pool size 8957
+2026-12-14T00:07:00Z INFO auth cache hit ratio 15%
+2026-12-14T00:08:00Z INFO auth job 515 done
+2026-12-14T00:09:00Z INFO auth health check ok
+2026-12-14T00:10:00Z INFO auth cache hit ratio 4177%
+2026-12-14T00:11:00Z INFO auth cache hit ratio 3256%
+2026-12-14T00:12:00Z WARN auth deprecated endpoint called
+2026-12-14T00:13:00Z WARN auth slow query 2231ms
+2026-12-14T00:14:00Z INFO auth connection pool size 4108
+2026-12-14T00:15:00Z INFO auth health check ok
+2026-12-14T00:16:00Z WARN auth deprecated endpoint called
+2026-12-14T00:17:00Z INFO auth connection pool size 7133
+2026-12-14T00:18:00Z INFO auth cache hit ratio 975%
+2026-12-14T00:19:00Z INFO auth cache hit ratio 8234%
+2026-12-14T00:20:00Z INFO auth cache hit ratio 1051%
+2026-12-14T00:21:00Z INFO auth health check ok
+2026-12-14T00:22:00Z WARN auth deprecated endpoint called
+2026-12-14T00:23:00Z INFO auth connection pool size 7555
+2026-12-14T00:24:00Z INFO auth job 2573 done
+2026-12-14T00:25:00Z INFO auth connection pool size 6602
+2026-12-14T00:26:00Z WARN auth deprecated endpoint called
+2026-12-14T00:27:00Z INFO auth request completed in 3397ms
+2026-12-14T00:28:00Z WARN auth retry budget nearly exhausted
+2026-12-14T00:29:00Z INFO auth health check ok
+2026-12-14T00:30:00Z INFO auth connection pool size 5416
+2026-12-14T00:31:00Z ERROR auth timeout waiting for lock
+2026-12-14T00:32:00Z INFO auth request completed in 8061ms
+2026-12-14T00:33:00Z WARN auth retry attempt 8289 for upstream
+2026-12-14T00:34:00Z WARN auth slow query 6201ms
+2026-12-14T00:35:00Z INFO auth job 8303 done
+2026-12-14T00:36:00Z INFO auth job 4381 done
+2026-12-14T00:37:00Z INFO auth request completed in 1526ms
+2026-12-14T00:38:00Z ERROR auth unhandled exception in handler
+2026-12-14T00:39:00Z INFO auth cache hit ratio 6379%
+2026-12-14T00:40:00Z INFO auth health check ok
+2026-12-14T00:41:00Z INFO auth connection pool size 2849
+2026-12-14T00:42:00Z INFO auth health check ok
+2026-12-14T00:43:00Z ERROR auth timeout waiting for lock
+2026-12-14T00:44:00Z INFO auth request completed in 584ms
+2026-12-14T00:45:00Z INFO auth job 3675 done
+2026-12-14T00:46:00Z INFO auth cache hit ratio 3015%
+2026-12-14T00:47:00Z WARN auth retry attempt 4078 for upstream
+2026-12-14T00:48:00Z WARN auth slow query 1241ms
+2026-12-14T00:49:00Z INFO auth connection pool size 7821
+2026-12-14T00:50:00Z INFO auth request completed in 8662ms
+2026-12-14T00:51:00Z INFO auth health check ok
+2026-12-14T00:52:00Z INFO auth request completed in 2197ms
+2026-12-14T00:53:00Z INFO auth cache hit ratio 8749%
+2026-12-14T00:54:00Z INFO auth job 6496 done
+2026-12-14T00:55:00Z INFO auth job 2973 done
+2026-12-14T00:56:00Z ERROR auth unhandled exception in handler
+2026-12-14T00:57:00Z WARN auth slow query 722ms
+2026-12-14T00:58:00Z INFO auth connection pool size 7455
+2026-12-14T00:59:00Z ERROR auth timeout after 3976ms calling upstream
+2026-12-14T01:00:00Z INFO auth job 3371 done
+2026-12-14T01:01:00Z INFO auth cache hit ratio 2194%
+2026-12-14T01:02:00Z INFO auth cache hit ratio 24%
+2026-12-14T01:03:00Z WARN auth deprecated endpoint called
+2026-12-14T01:04:00Z INFO auth health check ok
+2026-12-14T01:05:00Z INFO auth job 4193 done
+2026-12-14T01:06:00Z WARN auth retry budget nearly exhausted
+2026-12-14T01:07:00Z WARN auth deprecated endpoint called
+2026-12-14T01:08:00Z INFO auth request completed in 6294ms
+2026-12-14T01:09:00Z INFO auth request completed in 8771ms
+2026-12-14T01:10:00Z INFO auth job 5613 done
+2026-12-14T01:11:00Z INFO auth health check ok
+2026-12-14T01:12:00Z INFO auth health check ok
+2026-12-14T01:13:00Z WARN auth deprecated endpoint called
+2026-12-14T01:14:00Z INFO auth health check ok
+2026-12-14T01:15:00Z WARN auth retry budget nearly exhausted
+2026-12-14T01:16:00Z INFO auth health check ok
+2026-12-14T01:17:00Z INFO auth connection pool size 3131
+2026-12-14T01:18:00Z INFO auth request completed in 4197ms
+2026-12-14T01:19:00Z INFO auth connection pool size 6544
+2026-12-14T01:20:00Z INFO auth request completed in 4388ms
+2026-12-14T01:21:00Z INFO auth connection pool size 1189
+2026-12-14T01:22:00Z INFO auth health check ok
+2026-12-14T01:23:00Z INFO auth job 2711 done
+2026-12-14T01:24:00Z INFO auth health check ok
+2026-12-14T01:25:00Z WARN auth deprecated endpoint called
+2026-12-14T01:26:00Z INFO auth job 3346 done
+2026-12-14T01:27:00Z INFO auth job 5542 done
+2026-12-14T01:28:00Z INFO auth request completed in 5702ms
+2026-12-14T01:29:00Z INFO auth connection pool size 6658
+2026-12-14T01:30:00Z INFO auth job 451 done
+2026-12-14T01:31:00Z INFO auth cache hit ratio 4683%
+2026-12-14T01:32:00Z ERROR auth unhandled exception in handler
+2026-12-14T01:33:00Z ERROR auth timeout after 3038ms calling upstream
+2026-12-14T01:34:00Z INFO auth job 3767 done
+2026-12-14T01:35:00Z WARN auth slow query 373ms
+2026-12-14T01:36:00Z INFO auth job 5844 done
+2026-12-14T01:37:00Z ERROR auth unhandled exception in handler
+2026-12-14T01:38:00Z WARN auth deprecated endpoint called
+2026-12-14T01:39:00Z INFO auth health check ok
+2026-12-14T01:40:00Z INFO auth health check ok
+2026-12-14T01:41:00Z INFO auth request completed in 2443ms
+2026-12-14T01:42:00Z INFO auth cache hit ratio 3390%
+2026-12-14T01:43:00Z INFO auth connection pool size 4433
+2026-12-14T01:44:00Z INFO auth connection pool size 8960
+2026-12-14T01:45:00Z INFO auth cache hit ratio 3434%
+2026-12-14T01:46:00Z INFO auth request completed in 4299ms
+2026-12-14T01:47:00Z INFO auth request completed in 7385ms
+2026-12-14T01:48:00Z INFO auth cache hit ratio 524%
+2026-12-14T01:49:00Z INFO auth request completed in 5100ms
+2026-12-14T01:50:00Z INFO auth connection pool size 7660
+2026-12-14T01:51:00Z INFO auth request completed in 8791ms
+2026-12-14T01:52:00Z INFO auth health check ok
+2026-12-14T01:53:00Z INFO auth health check ok
+2026-12-14T01:54:00Z INFO auth request completed in 7239ms
+2026-12-14T01:55:00Z INFO auth job 4731 done
+2026-12-14T01:56:00Z WARN auth retry budget nearly exhausted
+2026-12-14T01:57:00Z ERROR auth timeout after 2523ms calling upstream
+2026-12-14T01:58:00Z INFO auth job 7164 done
+2026-12-14T01:59:00Z ERROR auth unhandled exception in handler
+2026-12-14T02:00:00Z INFO auth request completed in 8049ms
+2026-12-14T02:01:00Z INFO auth connection pool size 2148
+2026-12-14T02:02:00Z INFO auth cache hit ratio 252%
+2026-12-14T02:03:00Z INFO auth request completed in 5305ms
+2026-12-14T02:04:00Z INFO auth request completed in 3333ms
+2026-12-14T02:05:00Z INFO auth job 5575 done
+2026-12-14T02:06:00Z INFO auth health check ok
+2026-12-14T02:07:00Z INFO auth request completed in 8408ms
+2026-12-14T02:08:00Z WARN auth retry attempt 4776 for upstream
+2026-12-14T02:09:00Z INFO auth request completed in 3065ms
+2026-12-14T02:10:00Z INFO auth request completed in 8337ms
+2026-12-14T02:11:00Z INFO auth request completed in 4376ms
+2026-12-14T02:12:00Z INFO auth cache hit ratio 4540%
+2026-12-14T02:13:00Z INFO auth connection pool size 4947
+2026-12-14T02:14:00Z INFO auth job 6674 done
+2026-12-14T02:15:00Z INFO auth health check ok
+2026-12-14T02:16:00Z INFO auth request completed in 7717ms
+2026-12-14T02:17:00Z WARN auth deprecated endpoint called
+2026-12-14T02:18:00Z ERROR auth unhandled exception in handler
+2026-12-14T02:19:00Z INFO auth job 7959 done
+2026-12-14T02:20:00Z WARN auth retry budget nearly exhausted
+2026-12-14T02:21:00Z WARN auth retry budget nearly exhausted
+2026-12-14T02:22:00Z INFO auth request completed in 7468ms
+2026-12-14T02:23:00Z INFO auth job 3185 done
+2026-12-14T02:24:00Z ERROR auth timeout waiting for lock
+2026-12-14T02:25:00Z INFO auth connection pool size 3039
+2026-12-14T02:26:00Z ERROR auth unhandled exception in handler
+2026-12-14T02:27:00Z INFO auth request completed in 7209ms
+2026-12-14T02:28:00Z ERROR auth timeout waiting for lock
+2026-12-14T02:29:00Z WARN auth retry budget nearly exhausted
+2026-12-14T02:30:00Z INFO auth cache hit ratio 6109%
+2026-12-14T02:31:00Z INFO auth request completed in 2271ms
+2026-12-14T02:32:00Z ERROR auth unhandled exception in handler
+2026-12-14T02:33:00Z WARN auth deprecated endpoint called
+2026-12-14T02:34:00Z WARN auth slow query 4284ms
+2026-12-14T02:35:00Z INFO auth connection pool size 5246
+2026-12-14T02:36:00Z INFO auth connection pool size 7112
+2026-12-14T02:37:00Z INFO auth connection pool size 3457
+2026-12-14T02:38:00Z ERROR auth timeout waiting for lock
+2026-12-14T02:39:00Z INFO auth connection pool size 7868
+2026-12-14T02:40:00Z ERROR auth timeout after 1689ms calling upstream
+2026-12-14T02:41:00Z INFO auth connection pool size 4655
+2026-12-14T02:42:00Z INFO auth health check ok
+2026-12-14T02:43:00Z INFO auth job 2292 done
+2026-12-14T02:44:00Z INFO auth connection pool size 1982
+2026-12-14T02:45:00Z WARN auth retry budget nearly exhausted
+2026-12-14T02:46:00Z INFO auth cache hit ratio 1241%
+2026-12-14T02:47:00Z INFO auth request completed in 6860ms
+2026-12-14T02:48:00Z ERROR auth connection refused by db
+2026-12-14T02:49:00Z INFO auth job 4584 done
+2026-12-14T02:50:00Z INFO auth cache hit ratio 2093%
+2026-12-14T02:51:00Z INFO auth job 2795 done
+2026-12-14T02:52:00Z INFO auth connection pool size 2290
+2026-12-14T02:53:00Z WARN auth retry budget nearly exhausted
+2026-12-14T02:54:00Z INFO auth cache hit ratio 8240%
+2026-12-14T02:55:00Z INFO auth health check ok
+2026-12-14T02:56:00Z INFO auth cache hit ratio 4641%
+2026-12-14T02:57:00Z WARN auth retry budget nearly exhausted
+2026-12-14T02:58:00Z INFO auth cache hit ratio 1034%
+2026-12-14T02:59:00Z INFO auth cache hit ratio 3944%
+2026-12-14T03:00:00Z WARN auth retry attempt 1894 for upstream
+2026-12-14T03:01:00Z INFO auth connection pool size 6702
+2026-12-14T03:02:00Z INFO auth connection pool size 4119
+2026-12-14T03:03:00Z INFO auth health check ok
+2026-12-14T03:04:00Z WARN auth slow query 6803ms
+2026-12-14T03:05:00Z INFO auth request completed in 5202ms
+2026-12-14T03:06:00Z INFO auth cache hit ratio 5639%
+2026-12-14T03:07:00Z INFO auth health check ok
+2026-12-14T03:08:00Z INFO auth cache hit ratio 1232%
+2026-12-14T03:09:00Z WARN auth deprecated endpoint called
+2026-12-14T03:10:00Z ERROR auth unhandled exception in handler
+2026-12-14T03:11:00Z INFO auth job 4171 done
+2026-12-14T03:12:00Z INFO auth request completed in 8183ms
+2026-12-14T03:13:00Z INFO auth job 6382 done
+2026-12-14T03:14:00Z INFO auth cache hit ratio 2213%
+2026-12-14T03:15:00Z INFO auth request completed in 8562ms
+2026-12-14T03:16:00Z ERROR auth timeout after 5748ms calling upstream
+2026-12-14T03:17:00Z INFO auth health check ok
+2026-12-14T03:18:00Z INFO auth request completed in 4068ms
+2026-12-14T03:19:00Z INFO auth job 8961 done
+2026-12-14T03:20:00Z INFO auth request completed in 1340ms
+2026-12-14T03:21:00Z INFO auth cache hit ratio 248%
+2026-12-14T03:22:00Z INFO auth connection pool size 2809
+2026-12-14T03:23:00Z INFO auth connection pool size 8441
+2026-12-14T03:24:00Z WARN auth slow query 5265ms
+2026-12-14T03:25:00Z INFO auth connection pool size 101
+2026-12-14T03:26:00Z WARN auth retry attempt 5712 for upstream
+2026-12-14T03:27:00Z INFO auth connection pool size 958
+2026-12-14T03:28:00Z INFO auth connection pool size 58
+2026-12-14T03:29:00Z ERROR auth timeout waiting for lock
+2026-12-14T03:30:00Z INFO auth health check ok
+2026-12-14T03:31:00Z INFO auth cache hit ratio 1786%
+2026-12-14T03:32:00Z INFO auth request completed in 2954ms
+2026-12-14T03:33:00Z INFO auth cache hit ratio 3212%
+2026-12-14T03:34:00Z INFO auth request completed in 6248ms
+2026-12-14T03:35:00Z ERROR auth connection refused by db
+2026-12-14T03:36:00Z INFO auth cache hit ratio 6561%
+2026-12-14T03:37:00Z INFO auth job 7629 done
+2026-12-14T03:38:00Z INFO auth health check ok
+2026-12-14T03:39:00Z ERROR auth timeout after 5112ms calling upstream
+2026-12-14T03:40:00Z INFO auth connection pool size 6590
+2026-12-14T03:41:00Z INFO auth health check ok
+2026-12-14T03:42:00Z INFO auth request completed in 2910ms
+2026-12-14T03:43:00Z INFO auth cache hit ratio 7217%
+2026-12-14T03:44:00Z INFO auth cache hit ratio 3214%
+2026-12-14T03:45:00Z INFO auth request completed in 5748ms
+2026-12-14T03:46:00Z INFO auth request completed in 496ms
+2026-12-14T03:47:00Z INFO auth health check ok
+2026-12-14T03:48:00Z WARN auth retry budget nearly exhausted
+2026-12-14T03:49:00Z INFO auth cache hit ratio 4558%
+2026-12-14T03:50:00Z WARN auth retry attempt 2907 for upstream
+2026-12-14T03:51:00Z ERROR auth timeout waiting for lock
+2026-12-14T03:52:00Z INFO auth cache hit ratio 1355%
+2026-12-14T03:53:00Z WARN auth slow query 4706ms
+2026-12-14T03:54:00Z INFO auth request completed in 1511ms
+2026-12-14T03:55:00Z INFO auth request completed in 911ms
+2026-12-14T03:56:00Z INFO auth request completed in 7884ms
+2026-12-14T03:57:00Z INFO auth job 4916 done
+2026-12-14T03:58:00Z INFO auth health check ok
+2026-12-14T03:59:00Z INFO auth connection pool size 5085
+2026-12-14T04:00:00Z INFO auth job 8052 done
+2026-12-14T04:01:00Z INFO auth health check ok
+2026-12-14T04:02:00Z INFO auth cache hit ratio 6708%
+2026-12-14T04:03:00Z INFO auth request completed in 1593ms
+2026-12-14T04:04:00Z INFO auth health check ok
+2026-12-14T04:05:00Z INFO auth request completed in 8029ms
+2026-12-14T04:06:00Z ERROR auth unhandled exception in handler
+2026-12-14T04:07:00Z WARN auth retry budget nearly exhausted
+2026-12-14T04:08:00Z INFO auth job 7422 done
+2026-12-14T04:09:00Z INFO auth job 2215 done
+2026-12-14T04:10:00Z INFO auth request completed in 461ms
+2026-12-14T04:11:00Z INFO auth request completed in 1135ms
+2026-12-14T04:12:00Z ERROR auth timeout waiting for lock
+2026-12-14T04:13:00Z INFO auth request completed in 8366ms
+2026-12-14T04:14:00Z INFO auth request completed in 8529ms
+2026-12-14T04:15:00Z INFO auth job 1450 done
+2026-12-14T04:16:00Z INFO auth job 810 done
+2026-12-14T04:17:00Z INFO auth health check ok
+2026-12-14T04:18:00Z INFO auth job 5679 done
+2026-12-14T04:19:00Z INFO auth connection pool size 5108
+2026-12-14T04:20:00Z INFO auth connection pool size 3265
+2026-12-14T04:21:00Z WARN auth deprecated endpoint called
+2026-12-14T04:22:00Z INFO auth request completed in 7971ms
+2026-12-14T04:23:00Z INFO auth job 3135 done
+2026-12-14T04:24:00Z INFO auth connection pool size 8682
+2026-12-14T04:25:00Z INFO auth health check ok
+2026-12-14T04:26:00Z INFO auth job 2874 done
+2026-12-14T04:27:00Z INFO auth connection pool size 2502
+2026-12-14T04:28:00Z INFO auth cache hit ratio 7041%
+2026-12-14T04:29:00Z INFO auth request completed in 8743ms
+2026-12-14T04:30:00Z WARN auth deprecated endpoint called
+2026-12-14T04:31:00Z INFO auth connection pool size 4922
+2026-12-14T04:32:00Z INFO auth request completed in 8520ms
+2026-12-14T04:33:00Z INFO auth job 5704 done
+2026-12-14T04:34:00Z ERROR auth timeout waiting for lock
+2026-12-14T04:35:00Z INFO auth cache hit ratio 8392%
+2026-12-14T04:36:00Z WARN auth deprecated endpoint called
+2026-12-14T04:37:00Z INFO auth connection pool size 333
+2026-12-14T04:38:00Z INFO auth health check ok
+2026-12-14T04:39:00Z WARN auth slow query 2377ms
+2026-12-14T04:40:00Z WARN auth deprecated endpoint called
+2026-12-14T04:41:00Z WARN auth deprecated endpoint called
+2026-12-14T04:42:00Z INFO auth connection pool size 8697
+2026-12-14T04:43:00Z INFO auth job 2183 done
+2026-12-14T04:44:00Z WARN auth slow query 3030ms
+2026-12-14T04:45:00Z INFO auth connection pool size 4184
+2026-12-14T04:46:00Z INFO auth connection pool size 2560
+2026-12-14T04:47:00Z ERROR auth timeout after 6697ms calling upstream
+2026-12-14T04:48:00Z WARN auth slow query 8256ms
+2026-12-14T04:49:00Z INFO auth job 7659 done
+2026-12-14T04:50:00Z INFO auth health check ok
+2026-12-14T04:51:00Z WARN auth retry attempt 2702 for upstream
+2026-12-14T04:52:00Z INFO auth cache hit ratio 7388%
+2026-12-14T04:53:00Z INFO auth connection pool size 8741
+2026-12-14T04:54:00Z INFO auth job 7655 done
+2026-12-14T04:55:00Z INFO auth request completed in 4198ms
+2026-12-14T04:56:00Z INFO auth job 6276 done
+2026-12-14T04:57:00Z INFO auth health check ok
+2026-12-14T04:58:00Z INFO auth health check ok
+2026-12-14T04:59:00Z INFO auth cache hit ratio 7837%
+2026-12-14T05:00:00Z WARN auth deprecated endpoint called
+2026-12-14T05:01:00Z ERROR auth timeout waiting for lock
+2026-12-14T05:02:00Z INFO auth job 404 done
+2026-12-14T05:03:00Z WARN auth slow query 6711ms
+2026-12-14T05:04:00Z WARN auth slow query 6227ms
+2026-12-14T05:05:00Z INFO auth request completed in 5596ms
+2026-12-14T05:06:00Z ERROR auth timeout waiting for lock
+2026-12-14T05:07:00Z INFO auth request completed in 965ms
+2026-12-14T05:08:00Z INFO auth health check ok
+2026-12-14T05:09:00Z INFO auth cache hit ratio 1187%
+2026-12-14T05:10:00Z INFO auth connection pool size 3273
+2026-12-14T05:11:00Z INFO auth job 3423 done
+2026-12-14T05:12:00Z INFO auth connection pool size 3601
+2026-12-14T05:13:00Z INFO auth job 2026 done
+2026-12-14T05:14:00Z INFO auth cache hit ratio 934%
+2026-12-14T05:15:00Z INFO auth request completed in 4124ms
+2026-12-14T05:16:00Z INFO auth health check ok
+2026-12-14T05:17:00Z WARN auth slow query 705ms
+2026-12-14T05:18:00Z WARN auth retry budget nearly exhausted
+2026-12-14T05:19:00Z WARN auth retry budget nearly exhausted
+2026-12-14T05:20:00Z ERROR auth unhandled exception in handler
+2026-12-14T05:21:00Z INFO auth cache hit ratio 5315%
+2026-12-14T05:22:00Z INFO auth connection pool size 8537
+2026-12-14T05:23:00Z INFO auth connection pool size 1342
+2026-12-14T05:24:00Z WARN auth slow query 4865ms
+2026-12-14T05:25:00Z ERROR auth timeout waiting for lock
+2026-12-14T05:26:00Z WARN auth retry attempt 2676 for upstream
+2026-12-14T05:27:00Z INFO auth request completed in 1862ms
+2026-12-14T05:28:00Z WARN auth retry budget nearly exhausted
+2026-12-14T05:29:00Z WARN auth slow query 2152ms
+2026-12-14T05:30:00Z INFO auth job 2514 done
+2026-12-14T05:31:00Z WARN auth deprecated endpoint called
+2026-12-14T05:32:00Z INFO auth cache hit ratio 6163%
+2026-12-14T05:33:00Z WARN auth slow query 8718ms
+2026-12-14T05:34:00Z INFO auth request completed in 1380ms
+2026-12-14T05:35:00Z INFO auth cache hit ratio 8087%
+2026-12-14T05:36:00Z WARN auth retry budget nearly exhausted
+2026-12-14T05:37:00Z ERROR auth connection refused by db
+2026-12-14T05:38:00Z INFO auth cache hit ratio 1052%
+2026-12-14T05:39:00Z INFO auth job 6864 done
+2026-12-14T05:40:00Z INFO auth job 6071 done
+2026-12-14T05:41:00Z INFO auth request completed in 7454ms
+2026-12-14T05:42:00Z WARN auth retry attempt 5800 for upstream
+2026-12-14T05:43:00Z INFO auth health check ok
+2026-12-14T05:44:00Z ERROR auth timeout after 5886ms calling upstream
+2026-12-14T05:45:00Z INFO auth connection pool size 7763
+2026-12-14T05:46:00Z INFO auth health check ok
+2026-12-14T05:47:00Z INFO auth cache hit ratio 8252%
+2026-12-14T05:48:00Z ERROR auth timeout after 2359ms calling upstream
+2026-12-14T05:49:00Z INFO auth health check ok
+2026-12-14T05:50:00Z ERROR auth connection refused by db
+2026-12-14T05:51:00Z WARN auth retry attempt 4373 for upstream
+2026-12-14T05:52:00Z INFO auth cache hit ratio 3748%
+2026-12-14T05:53:00Z INFO auth cache hit ratio 1283%
+2026-12-14T05:54:00Z WARN auth retry attempt 1362 for upstream
+2026-12-14T05:55:00Z WARN auth retry budget nearly exhausted
+2026-12-14T05:56:00Z INFO auth health check ok
+2026-12-14T05:57:00Z ERROR auth timeout waiting for lock
+2026-12-14T05:58:00Z INFO auth health check ok
+2026-12-14T05:59:00Z ERROR auth timeout after 2897ms calling upstream
+2026-12-14T06:00:00Z ERROR auth connection refused by db
+2026-12-14T06:01:00Z WARN auth deprecated endpoint called
+2026-12-14T06:02:00Z INFO auth health check ok
+2026-12-14T06:03:00Z INFO auth health check ok
+2026-12-14T06:04:00Z INFO auth health check ok
+2026-12-14T06:05:00Z INFO auth cache hit ratio 4436%
+2026-12-14T06:06:00Z INFO auth cache hit ratio 3261%
+2026-12-14T06:07:00Z INFO auth request completed in 3044ms
+2026-12-14T06:08:00Z INFO auth health check ok
+2026-12-14T06:09:00Z INFO auth request completed in 5423ms
+2026-12-14T06:10:00Z WARN auth retry budget nearly exhausted
+2026-12-14T06:11:00Z INFO auth health check ok
+2026-12-14T06:12:00Z WARN auth deprecated endpoint called
+2026-12-14T06:13:00Z INFO auth health check ok
+2026-12-14T06:14:00Z INFO auth connection pool size 4751
+2026-12-14T06:15:00Z WARN auth deprecated endpoint called
+2026-12-14T06:16:00Z INFO auth health check ok
+2026-12-14T06:17:00Z INFO auth request completed in 339ms
+2026-12-14T06:18:00Z INFO auth job 6855 done
+2026-12-14T06:19:00Z INFO auth cache hit ratio 2695%
+2026-12-14T06:20:00Z INFO auth cache hit ratio 1509%
+2026-12-14T06:21:00Z INFO auth request completed in 8033ms
+2026-12-14T06:22:00Z WARN auth retry budget nearly exhausted
+2026-12-14T06:23:00Z INFO auth cache hit ratio 2183%
+2026-12-14T06:24:00Z INFO auth health check ok
+2026-12-14T06:25:00Z INFO auth request completed in 994ms
+2026-12-14T06:26:00Z INFO auth connection pool size 8482
+2026-12-14T06:27:00Z WARN auth retry budget nearly exhausted
+2026-12-14T06:28:00Z INFO auth job 6636 done
+2026-12-14T06:29:00Z INFO auth health check ok
+2026-12-14T06:30:00Z WARN auth retry attempt 8771 for upstream
+2026-12-14T06:31:00Z INFO auth cache hit ratio 933%
+2026-12-14T06:32:00Z INFO auth health check ok
+2026-12-14T06:33:00Z INFO auth job 847 done
+2026-12-14T06:34:00Z INFO auth health check ok
+2026-12-14T06:35:00Z INFO auth request completed in 142ms
+2026-12-14T06:36:00Z ERROR auth timeout waiting for lock
+2026-12-14T06:37:00Z INFO auth health check ok
+2026-12-14T06:38:00Z INFO auth connection pool size 114
+2026-12-14T06:39:00Z WARN auth retry budget nearly exhausted
